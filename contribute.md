@@ -1,0 +1,5 @@
+# Contributing to the Axon Ivy Market
+
+You want to share your product in the Axon Ivy Market? Then this guide is for
+you. It goes through the major steps that are required to create your own market
+product.
