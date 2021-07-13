@@ -1,5 +1,3 @@
-## Project Setup
-
 Anything that can be coded and wrapped in an Ivy Project, can be served as market product. We will need it as maven compliant workspace in order to distribute it in a secure and effective way. The code, it's build infrastructure and target repository will live for free on Github.
 
 A popular example for the steps being explained is the [A-Trust](https://github.com/axonivy-market/a-trust-connector) connector.
