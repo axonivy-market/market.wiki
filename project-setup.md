@@ -9,7 +9,7 @@ Here's how to set it up:
 1. Login to Github.com or create an account in advance if you have yet none.
 2. Create your own product repo by copying from our [template](https://github.com/axonivy-market/market-product/generate)
 3. Edit the `pom.xml` in the repository right there on Github
-        * set your product `name` and `artifactId`.
+        1. set your product `name` and `artifactId`.
 4. Clone the created repository onto your local disc.
 5. Import your local repository into the Axon IvyDesigner via `Import` -> `Maven` -> `Existing Maven Project`
 4. Use the Axon IvyDesigner to create 3 distinct projects within the local repository.
@@ -17,5 +17,5 @@ Here's how to set it up:
 	2. A demo project that demonstrates a valid use-case of your product
 	3. A test project (created using the`New Ivy Test Project wizard`), that proofs the quality of the product
 5. Add, commit and push the created project files to Github.com. 
-        * A Github Action build will run automatically and verify that the projects can be built and published with Maven.
+        1. A Github Action build will run automatically and verify that the projects can be built and published with Maven.
 6. Finally, you can implemented your product, it's Demo and the Tests.
