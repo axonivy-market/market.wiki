@@ -18,10 +18,19 @@ Here's how to set it up:
     ![clone](img/repo-clone.png)
 5. Import your local repository into the Axon IvyDesigner via `Import` -> `Maven` -> `Existing Maven Project`
     ![import](img/import-maven.png)
-4. Use the Axon IvyDesigner to create 3 distinct projects within the local repository.
-	1. The main project that contains your product to share
-	2. A demo project that demonstrates a valid use-case of your product
-	3. A test project (created using the`New Ivy Test Project wizard`), that proofs the quality of the product
+4. Use the Axon IvyDesigner to create 3 distinct projects within the local repository. Start creating from the previously imported module project.
+![new](img/project-new-child.png)
+	1. Create the main project that contains your product to share. Take care that the name matches the one you entered in the pomx.xml back in step 3.
+    ![new-main](img/project-new-wizard.png)
+	2. Create a demo project that demonstrates a valid use-case of your product. After clicking Next in the wizard, set the previously created project as dependency.
+	![new-demo](img/project-wizard-new-demo.png)
+    ![new-dep](img/project-wizard-new-demo-dependent.png)
+	3. Create a test project (created using the `New Ivy Test Project wizard`), that proofs the quality of the product.
+    ![new-test](img/project-new-test.png)
+        1. Select the product as project under test. And pick testing flavours you d'like to create.
+        ![test-flavour](img/project-new-test-flavour.png)
+        1. Change the name to end with `-test`.
+        ![test-naming](img/project-new-test-naming.png)
 5. Add, commit and push the created project files to Github.com. 
     1. A Github Action build will run automatically and verify that the projects can be built and published with Maven.
 6. Finally, you can implemented your product, it's Demo and the Tests.
