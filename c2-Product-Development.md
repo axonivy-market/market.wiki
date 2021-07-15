@@ -15,7 +15,8 @@ Market products should expose their feature-set for all market customers in a co
 
 Try to build a demo that requires little or no manual setup effort, so that interested customers can quickly experiment with your product.
 
-If your Demo includes Html Dialogs, please use the frame-8 template layout for your dialog. So that it neatly integrates into any version of the Axon.ivy Portal.
+If your Demo includes Html Dialogs, please use a `frame` based layout for your dialog. So that it neatly integrates into any version of the Axon.ivy Portal.
+![frame-layout](img/dev-demo-hd-layout.png)
 
 # Quality
 Products promoted in the Axon.ivy Market should go through thorough quality tests to meet our customers expectations. To keep the quality as the product evolves, automated unit or integration tests are a must. Fortunately the Axon.ivy Platform has integrated many ways to write fast and effective tests. See our docs [Concepts Testings](https://dev.axonivy.com/doc/9.2/concepts/testing/index.html).
