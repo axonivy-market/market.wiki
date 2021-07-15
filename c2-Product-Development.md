@@ -16,6 +16,7 @@ Market products should expose their feature-set for all market customers in a co
 Try to build a demo that requires little or no manual setup effort, so that interested customers can quickly experiment with your product.
 
 If your Demo includes Html Dialogs, please use a `frame` based layout for your dialog. So that it neatly integrates into any version of the Axon.ivy Portal.
+
 ![frame-layout](img/dev-demo-hd-layout.png)
 
 # Quality
