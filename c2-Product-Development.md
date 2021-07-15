@@ -1,17 +1,18 @@
 # Implement
-Implement your product in the main project created in the setup phase. Use all the tools and feature of the AxonIvy Designer in  you like to share on the market in a single project. 
-To make your features easy to reuse, you should add a Callable SubProcess that can be used by consumers of your product. 
+Implement your product in the main project created in the setup phase. You may use all the tools and feature of the AxonIvy Designer, such as Maven dependencies, OpenAPI Rest Clients or pure Java, to implement your market product. 
+
+To make your features easy to reuse however, you should add Callable Sub Process as wrappers for the features that can be used by consumers of your product. 
 
 ## Connectors
-In the Process Editor's Activity Drawer there is a generic element called 'Connector'. Most market product implement some kind of a connector to an existing third-party or technology stack and should therefore be listed as connector element.
+In the Process Editor's Activity Drawer there is a generic element called 'Connector'. Most market products implement some kind of a connector to an existing third-party service or technology stack and should therefore be listed as connector element.
 However, to be listed in this drawer, the developer has to mark Callable SubProcess StartEvents as 'connector' compliant features. You can do so by opening the Inscription Editor of the start, and adding the 'connector' Tag in Name tab.
 
 To raise the attraction of your start, you may also add a description and assign a special icon to it. The Icon and Description will be shown in the connector browser of the end user.
 
 # Demonstrate
-Market products should expose their feature-set for all market customers in a comprehensive way. Therefore you should add a Demo process and maybe some Html Dialogs that show classic use-cases of your product. They must be added to the -demo project created in the setup phase.
+Market products should expose their feature-set for all market customers in a comprehensive way. Therefore you should add a Demo process and maybe some Html Dialogs that show classic use-cases of your product. They must be added to the `-demo` project created in the setup phase.
 
-Try to build a demo that requires little or no setup effort, so that interested customers can quickly experiment with your product.
+Try to build a demo that requires little or no manual setup effort, so that interested customers can quickly experiment with your product.
 
 # Quality
 Products promoted in the Axon.ivy Market should go through thorough quality tests to meet our customers expectations. To keep the quality as the product evolves, automated unit or integration tests are a must. Fortunately the Axon.ivy Platform has integrated many ways to write fast and effective tests. See our docs [Concepts Testings](https://dev.axonivy.com/doc/9.2/concepts/testing/index.html).
