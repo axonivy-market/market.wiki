@@ -45,4 +45,4 @@ Create a test project (created using the `New Ivy Test Project wizard`), that pr
 ## Push to Remote
 1. Add, commit and push the created project files to Github.com. 
     1. A Github Action build will run automatically and verify that the projects can be built and published with Maven.
-1. Finally, you can implemented your product, it's Demo and the Tests.
+1. Finally, you can [implemented your product](c2-Product-Development), it's Demo and the Tests.
