@@ -38,8 +38,7 @@ such as VS Code, for this.
 
 ### Minmal content
 
-You may copy the `meta.json` from an existing product, such as the UiPath
-connector [meta.json](../market/connector/uipath/meta.json), and adapt it for
+You may copy the `meta.json` from an existing product, such as the Sftp-Connector [meta.json](https://github.com/axonivy/market/blob/master/market/connector/sftp/meta.json), and adapt it for
 your needs.
 
 The most important contents of a `meta.json` file are:
