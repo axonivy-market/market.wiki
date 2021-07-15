@@ -5,12 +5,15 @@ To make your features easy to reuse, you should add a Callable SubProcess that c
 ## Connectors
 In the Process Editor's Activity Drawer there is a generic element called 'Connector'. Most market product implement some kind of a connector to an existing third-party or technology stack and should therefore be listed as connector element.
 However, to be listed in this drawer, the developer has to mark Callable SubProcess StartEvents as 'connector' compliant features. You can do so by opening the Inscription Editor of the start, and adding the 'connector' Tag in Name tab.
+
 To raise the attraction of your start, you may also add a description and assign a special icon to it. The Icon and Description will be shown in the connector browser of the end user.
 
 # Demonstrate
 Market products should expose their feature-set for all market customers in a comprehensive way. Therefore you should add a Demo process and maybe some Html Dialogs that show classic use-cases of your product. They must be added to the -demo project created in the setup phase.
+
 Try to build a demo that requires little or no setup effort, so that interested customers can quickly experiment with your product.
 
 # Quality
-Products promoted in the Axon.ivy Market should go through thorough quality tests to meet our customers expectations. To keep quality constants over time as the product evolves, automated unit or integration tests are a must. Fortunately the Axon.ivy Platform has integrated many ways to write fast and effective tests: https://dev.axonivy.com/doc/9.2/concepts/testing/index.html 
-No extra effort has to be spent to setup build jobs for test written with the platform tooling. A Maven build will run on each and every push to your product repository, by the Github Actions infrastructure you inherited by copying the market-product template repository.
+Products promoted in the Axon.ivy Market should go through thorough quality tests to meet our customers expectations. To keep the quality while the as the product evolves, automated unit or integration tests are a must. Fortunately the Axon.ivy Platform has integrated many ways to write fast and effective tests. See our docs [Concepts Testings](https://dev.axonivy.com/doc/9.2/concepts/testing/index.html).
+
+What's more, no extra effort has to be spent to setup build jobs for tests written with the platform tooling. A Maven build will run on each and every push to your product repository, by the Github Actions infrastructure you inherited from the market-product template repository.
