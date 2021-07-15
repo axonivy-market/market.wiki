@@ -5,7 +5,7 @@ To make your features easy to reuse however, you should add Callable Sub Process
 
 ## Connectors
 In the Process Editor's Activity Drawer there is a generic element called 'Connector'. Most market products implement some kind of a connector to an existing third-party service or technology stack and should therefore be listed as connector element.
-However, to be listed in this drawer, the developer has to mark Callable SubProcess StartEvents as 'connector' compliant features. You can do so by opening the Inscription Editor of the start, and adding the 'connector' Tag in Name tab.
+However, to be listed in this drawer, the developer has to mark Callable SubProcess StartEvents as 'connector' compliant features. You can do so by opening the Inscription Editor of the start, and adding the 'connector' Tag in [Name tab](https://dev.axonivy.com/doc/dev/designer-guide/process-modeling/process-elements/common-tabs.html#name-tab).
 
 To raise the attraction of your start, you may also add a description and assign a special icon to it. The Icon and Description will be shown in the connector browser of the end user.
 
