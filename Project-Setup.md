@@ -25,7 +25,7 @@ Use the Axon IvyDesigner to create 3 distinct projects within the local reposito
 ![new](img/project-new-child.png)
 
 ### Main Project
-Create the main project that contains your product to share. Take care that the name matches the one you entered in the pomx.xml back in step 3.
+Create the main project that contains your product to share. Take care that the name matches the one you entered in the pom.xml back in step 3.
 ![new-main](img/project-new-wizard.png)
 
 ### Demo Project
