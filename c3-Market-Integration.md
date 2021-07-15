@@ -1,0 +1,78 @@
+# Market Integration
+
+Here's how your built product can enroll to the official AxonIvy Market.
+
+### Initiate
+
+1. Create a private fork of this repository by clicking on this [fork](https://github.com/axonivy/market/fork) link.
+1. Clone the created private repository onto your computer.
+1. Create a new directory, naming your product under the `market` directory of
+   your local `Axon Ivy Market` repository copy. Within this directory the
+   following files are essential and must exist.
+
+
+### Product Files
+
+- **README.md**: markdown formatted text to promote and describe the features of
+  your product. This readme will be shown on your product detail page. You may
+  refer to images, such as screenshots, within the file. Simply add such images
+  into the product directory (e.g. under ``doc/img/myScreen.png``) and include
+  it in your readme with a relative link ```![myFancyFeature](doc/img/myScreen.png)```.
+  Demo (## Demo) and Setup (## Setup) section will handled and promote in seperate
+  tabs in the market.
+- **logo.png**: an image displaying your product or brand icon. It will be used
+  on the market search overview page, in the header of the product detail page
+  and in the Axon Ivy Designer install wizard. The logo must be square.
+- **meta.json**: the product meta file to describe your product integration into
+  the market and also the Designer install recipe. See the next section for
+  details.
+
+
+### Product meta.json
+
+This file defines how your product is being integrated into the [Axon Ivy Market
+web](https://market.axonivy.com) interface and it's install procedure.
+
+The meta.json must be written in JSON format. We recommend to use an editor,
+such as VS Code, for this.
+
+### Minmal content
+
+You may copy the `meta.json` from an existing product, such as the UiPath
+connector [meta.json](../market/connector/uipath/meta.json), and adapt it for
+your needs.
+
+The most important contents of a `meta.json` file are:
+
+```
+{
+	"id": "mytechnicalproductid",
+	"name": "Product name under which it should occur in the market",
+	"description": "Short nice description",
+	"listed": false,
+	"vendor": "Axon Ivy AG",
+	"platformReview": "4.5",
+	"sourceUrl": "https://github.com/axonivy/market",
+	"language": "English",
+	"industry": "Cross-Industry",
+	"compatibility": "9.2+",
+	"type": "connector",
+	"tags": ["list", "of", "search", "tags" ],
+	"installers": [
+		{
+			....
+		}
+	]
+}
+```
+
+For type you need to choose one of "connector", "process", "solution" or "util".
+
+### Custom installation
+
+Once you set the `id`, `name` of a product in a `meta.json` you can already
+simulate it's installation to a real Designer. Use the `CTRL+ALT+I` combo in the
+Axon Ivy Designer to start the product installation from a custom source.
+Provide the path to your `meta.json` in URI compatible format (e.g.
+`file:/home/myuser/dev/market/market/connector/myconnector/meta.json`) and
+proceed to the normal installation process by pressing `OK`.
