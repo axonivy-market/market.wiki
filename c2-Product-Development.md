@@ -14,6 +14,6 @@ Market products should expose their feature-set for all market customers in a co
 Try to build a demo that requires little or no setup effort, so that interested customers can quickly experiment with your product.
 
 # Quality
-Products promoted in the Axon.ivy Market should go through thorough quality tests to meet our customers expectations. To keep the quality while the as the product evolves, automated unit or integration tests are a must. Fortunately the Axon.ivy Platform has integrated many ways to write fast and effective tests. See our docs [Concepts Testings](https://dev.axonivy.com/doc/9.2/concepts/testing/index.html).
+Products promoted in the Axon.ivy Market should go through thorough quality tests to meet our customers expectations. To keep the quality as the product evolves, automated unit or integration tests are a must. Fortunately the Axon.ivy Platform has integrated many ways to write fast and effective tests. See our docs [Concepts Testings](https://dev.axonivy.com/doc/9.2/concepts/testing/index.html).
 
 What's more, no extra effort has to be spent to setup build jobs for tests written with the platform tooling. A Maven build will run on each and every push to your product repository, by the Github Actions infrastructure you inherited from the market-product template repository.
