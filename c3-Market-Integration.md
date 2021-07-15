@@ -2,7 +2,7 @@
 
 Here's how your built product can enroll to the official AxonIvy Market.
 
-### Initiate
+## Initiate
 
 1. Create a private fork of this repository by clicking on this [fork](https://github.com/axonivy/market/fork) link.
 1. Clone the created private repository onto your computer.
@@ -11,7 +11,7 @@ Here's how your built product can enroll to the official AxonIvy Market.
    following files are essential and must exist.
 
 
-### Product Files
+## Product Files
 
 - **README.md**: markdown formatted text to promote and describe the features of
   your product. This readme will be shown on your product detail page. You may
@@ -28,7 +28,7 @@ Here's how your built product can enroll to the official AxonIvy Market.
   details.
 
 
-### Product meta.json
+## Product meta.json
 
 This file defines how your product is being integrated into the [Axon Ivy Market
 web](https://market.axonivy.com) interface and it's install procedure.
@@ -77,7 +77,7 @@ Provide the path to your `meta.json` in URI compatible format (e.g.
 `file:/home/myuser/dev/market/market/connector/myconnector/meta.json`) and
 proceed to the normal installation process by pressing `OK`.
 
-## Product Installer Reference
+### Product Installer Reference
 
 The available installers can be found in the product documentation of the Axon
 Ivy Platform: https://developer.axonivy.com/doc/dev/market-installer-reference/
