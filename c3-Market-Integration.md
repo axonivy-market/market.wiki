@@ -76,3 +76,16 @@ Axon Ivy Designer to start the product installation from a custom source.
 Provide the path to your `meta.json` in URI compatible format (e.g.
 `file:/home/myuser/dev/market/market/connector/myconnector/meta.json`) and
 proceed to the normal installation process by pressing `OK`.
+
+## Product Installer Reference
+
+The available installers can be found in the product documentation of the Axon
+Ivy Platform: https://developer.axonivy.com/doc/dev/market-installer-reference/
+
+## Publish & celebrate
+
+Once you arrive here, you very likely have already built your first market
+product. Please don't keep it private in your local fork, but fire us a pull
+request in order to integrate it into the official Axon Ivy Market.
+
+It's pure joy to share re-usable workflow products with the community
