@@ -20,6 +20,6 @@ If your Demo includes Html Dialogs, please use a `frame` based layout for your d
 ![frame-layout](img/dev-demo-hd-layout.png)
 
 # Quality
-Products promoted in the Axon Ivy Market should go through thorough quality tests to meet our customers expectations. To keep the quality high as the product evolves, automated unit or integration tests are a must. Fortunately, the Axon Ivy Platform offers many ways to write fast and effective tests. Refer to our [Concepts Testings](https://dev.axonivy.com/doc/9.2/concepts/testing/index.html) chapter for a more information about testing.
+Products promoted in the Axon Ivy Market should go through thorough quality tests to meet our customers expectations. To keep the quality high as the product evolves, automated unit or integration tests are a must. Fortunately, the Axon Ivy Platform offers many ways to write fast and effective tests. Refer to our [Testing Concepts](https://dev.axonivy.com/doc/9.2/concepts/testing/index.html) chapter for a more information about testing.
 
 Furthermore, you do not need to spend any extra effort to setup build jobs for your tests. A Maven build will run on each and every push to your product repository, thanks to the GitHub Actions infrastructure you inherited from the market-product template repository.
