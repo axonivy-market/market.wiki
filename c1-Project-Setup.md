@@ -1,31 +1,36 @@
-Anything that can be coded and wrapped in an Ivy Project, can be served as market product. We will need it as maven compliant workspace in order to distribute it in a secure and effective way. The code, it's build infrastructure and target repository will live for free on Github.
+Anything that can be coded and wrapped in an Ivy project can be served as market product. in order to distribute it in a secure and effective way, the Ivy infrastructure needs the product available as a Maven compliant workspace. The code, its build infrastructure and target repository will live (free of charge) on Github.
 
-A popular example for the steps being explained is the [A-Trust](https://github.com/axonivy-market/a-trust-connector) connector.
+A great example on how a market product needs to be setup is the [A-Trust](https://github.com/axonivy-market/a-trust-connector) connector. You can use this connector as reference if you are unsure on how to implement your product.
 
-Here's how to set it up:
+Follow these steps to create your market product:
 
-## Initialize a new Repository
-1. Login to Github.com or create an account in advance if you have yet none.
-2. Create your own product repo by copying from our [template](https://github.com/axonivy-market/market-product/generate).
+## Initialize a new repository
+1. Login to Github.com or create a new account if you do not have one yet.
+2. Create your own product repo by copying our [template](https://github.com/axonivy-market/market-product/generate).
 ![create](img/create-repo.png)
-3. Adjust the names in the `pom.xml` right there on Github
+3. Adjust the names in the `pom.xml` right in your browser
     1. Click on the pom.xml and start editing
     ![edit](img/pom-edit.png)
-    1. set your product `name` and `artifactId`.
+    1. Set your product `name` and `artifactId`
     ![edit](img/pom-name.png)
-    1. save your changes by committing to master
+    1. Save your changes by committing to master
     ![edit](img/pom-commit.png)
 4. Clone the created repository onto your local disc.
     ![clone](img/repo-clone.png)
-5. Import your local repository into the Axon IvyDesigner via `Import` -> `Maven` -> `Existing Maven Project`
+5. Import your local repository into the Axon Ivy Designer via `Import` -> `Maven` -> `Existing Maven Project`
     ![import](img/import-maven.png)
 
 ## Create your product projects
-Use the Axon IvyDesigner to create 3 distinct projects within the local repository. Start creating from the previously imported module project.
+Use the Axon Ivy Designer to create three distinct projects within the local repository:
+1. A main project
+1. A demo project
+1. A test project
+
+Create the new project from the previously imported module project.
 ![new](img/project-new-child.png)
 
 ### Main Project
-Create the main project that contains your product to share. Take care that the name matches the one you entered in the pom.xml back in step 3.
+Create the main project that contains the product you want to share. Be careful that the name matches the one you entered in the pom.xml back in step 3.
 ![new-main](img/project-new-wizard.png)
 
 ### Demo Project
@@ -34,15 +39,15 @@ Create a demo project that demonstrates a valid use-case of your product. After 
 ![new-dep](img/project-wizard-new-demo-dependent.png)
 
 ### Test Project
-Create a test project (created using the `New Ivy Test Project wizard`), that proofs the quality of the product.
+Create a test project (created using the `New Ivy Test Project` wizard) that assures the quality of the product.
 ![new-test](img/project-new-test.png)
 
-1. Select the product as project under test. And pick testing flavours you d'like to create.
+1. Select the product as project under test and pick testing flavors you would like to use.
 ![test-flavour](img/project-new-test-flavour.png)
-1. Change the name to end with `-test`.
+1. Change the project name so it ends with `-test`.
 ![test-naming](img/project-new-test-naming.png)
 
 ## Push to Remote
 1. Add, commit and push the created project files to Github.com. 
-    1. A Github Action build will run automatically and verify that the projects can be built and published with Maven.
-1. Finally, you can [implemented your product](c2-Product-Development), it's Demo and the Tests.
+    1. A GitHub Action build will run automatically and verify that the projects can be built and published with Maven.
+1. Finally, you can start [implementing your product](c2-Product-Development), its demo and the tests.
