@@ -1,4 +1,4 @@
-Anything that can be coded and wrapped in an Ivy project can be served as market product. in order to distribute it in a secure and effective way, the Ivy infrastructure needs the product available as a Maven compliant workspace. The code, its build infrastructure and target repository will live (free of charge) on Github.
+Anything that can be coded and wrapped in an Ivy project can be served as market product. In order to distribute it in a secure and effective way, the Ivy infrastructure needs the product available as a Maven compliant workspace. The code, its build infrastructure and target repository will live (free of charge) on Github.
 
 A great example on how a market product needs to be setup is the [A-Trust](https://github.com/axonivy-market/a-trust-connector) connector. You can use this connector as reference if you are unsure on how to implement your product.
 
