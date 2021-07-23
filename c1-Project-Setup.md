@@ -13,6 +13,7 @@ Follow these steps to create your market product:
     ![edit](img/pom-edit.png)
     1. Set your product `name` and `artifactId`
     ![edit](img/pom-name.png)
+    1. Indicate the platform version that supports your product by settings the `<version>`
     1. Save your changes by committing to master
     ![edit](img/pom-commit.png)
 4. Clone the created repository onto your local disc.
@@ -46,6 +47,10 @@ Create a test project (created using the `New Ivy Test Project` wizard) that ass
 ![test-flavour](img/project-new-test-flavour.png)
 1. Change the project name so it ends with `-test`.
 ![test-naming](img/project-new-test-naming.png)
+
+### Streamline versions
+In all 3 created projects, navigate to `Definitions/Deployment` and open the Deployment editor. Set the same project version as in the main module pom.xml (e.g. `9.2.0-SNAPSHOT`)
+It should likewise match a release of the Axon Ivy platform you are going to comply with.
 
 ## Push to Remote
 1. Add, commit and push the created project files to Github.com. 
