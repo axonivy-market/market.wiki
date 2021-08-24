@@ -39,6 +39,9 @@ Create a demo project that demonstrates a valid use-case of your product. After 
 ![new-demo](img/project-wizard-new-demo.png)
 ![new-dep](img/project-wizard-new-demo-dependent.png)
 
+Go to `pom.xml` and change the version of your product to `${project.version}`. So you no longer need
+to maintain the correct version here.
+
 ### Test Project
 Create a test project (created using the `New Ivy Test Project` wizard) that assures the quality of the product.
 ![new-test](img/project-new-test.png)
@@ -47,6 +50,9 @@ Create a test project (created using the `New Ivy Test Project` wizard) that ass
 ![test-flavour](img/project-new-test-flavour.png)
 1. Change the project name so it ends with `-test`.
 ![test-naming](img/project-new-test-naming.png)
+
+Go to `pom.xml` and change the version of your product to `${project.version}`. So you no longer need
+to maintain the correct version here.
 
 ### Streamline versions
 In all 3 created projects, navigate to `Definitions/Deployment` and open the Deployment editor. Set the same project version as in the main module pom.xml (e.g. `9.2.0-SNAPSHOT`)
