@@ -1,4 +1,4 @@
-# Market Integration
+# Product
 
 Here are the steps on how your built product can be added to the official Axon Ivy Market.
 
@@ -63,6 +63,12 @@ proceed to the normal installation process by pressing `OK`.
 The available installers can be found in the product documentation of the Axon
 Ivy Platform: https://developer.axonivy.com/doc/dev/market-installer-reference/
 
+
+
+# Market Integration
+
+## Deploy to maven artifactory
+
 ## Publish & celebrate
 
 Once you made it to this point, you have already built your first market
@@ -70,3 +76,7 @@ product. Please don't keep it private in your local fork, but fire us a pull
 request in order to integrate it into the official Axon Ivy Market.
 
 It is a pure joy to share re-usable workflow products with the community!
+
+## How to get in the official market
+--> Create a issue
+
