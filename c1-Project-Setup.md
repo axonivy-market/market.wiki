@@ -54,8 +54,29 @@ Create a test project (created using the `New Ivy Test Project` wizard) that ass
 Go to `pom.xml` and change the version of your product to `${project.version}`. So you no longer need
 to maintain the correct version here.
 
+To prevent that the test artifact gets deployed to the maven repository. Disable the deployment by adding
+this code snippet to the `pom.xml` of your test project.
+
+```
+<build>
+  ...
+  <pluginManagement>
+    <plugins>
+      <plugin>
+        <artifactId>maven-deploy-plugin</artifactId>
+        <version>3.0.0-M1</version>
+        <configuration>
+          <skip>true</skip>
+        </configuration>
+      </plugin>`
+    </plugins>`
+  </pluginManagement>`
+  ...
+</build>
+```
+
 ### Streamline versions
-In all 3 created projects, navigate to `Definitions/Deployment` and open the Deployment editor. Set the same project version as in the main module pom.xml (e.g. `9.2.0-SNAPSHOT`)
+In all 3 created projects, navigate to `pom.xml` and open the Deployment editor. Set the same project version as in the main module pom.xml (e.g. `9.2.0-SNAPSHOT`)
 It should likewise match a release of the Axon Ivy platform you are going to comply with.
 
 ## Push to Remote
