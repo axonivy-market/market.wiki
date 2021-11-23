@@ -67,7 +67,9 @@ All products are integrated with an maven artifactory. Basically you can
 deploy to anywhere but we recommend to use our setup. By default the GitHub
 Actions in your repository out of the template will deploy to the GitHub maven package repository.
 And we just have added a mirror of this (maven.axonivy.com). All what
-you need to do is to start a Release build.
+you need to do is to start a release build.
+
+![Release Build](https://github.com/axonivy/market/blob/master/doc/img/releaseBuild.png)
 
 The release build will:
 
