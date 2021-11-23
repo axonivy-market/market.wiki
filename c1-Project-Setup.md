@@ -39,8 +39,6 @@ Create a demo project that demonstrates a valid use-case of your product. After 
 ![new-demo](img/project-wizard-new-demo.png)
 ![new-dep](img/project-wizard-new-demo-dependent.png)
 
-After you create your demo process make sure to add 'demo' tag on the start request element. That will allow automatically opening the process upon project import.
-
 Go to `pom.xml` and change the version of your product to `${project.version}`. So you no longer need
 to maintain the correct version here.
 
