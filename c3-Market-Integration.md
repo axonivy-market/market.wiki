@@ -57,6 +57,10 @@ To get into the Axon Ivy Market you need another Maven artifact called the *prod
 
 # Market Integration
 
+That it can be shown in the official market you need to deploy
+your product to a maven artifactory and we need to create a 
+new entry in the market.
+
 ## Deploy to maven artifactory
 
 All products are integrated with an maven artifactory. Basically you can 
