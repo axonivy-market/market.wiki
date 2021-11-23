@@ -4,12 +4,10 @@ Here are the steps on how your built product can be added to the official Axon I
 
 ## Initiate
 
-1. Create a private fork of this repository by clicking on this [fork](https://github.com/axonivy/market/fork) link.
-1. Clone the forked repository to your computer.
-1. Create a new directory with the name of your product under the `market` directory of
-   your local `Axon Ivy Market` repository fork. Within this directory the
-   following files are essential and must exist:
+To get into the Axon Ivy Market you need another Maven artifact called the product artifact. The product artifact includes the product files.
 
+The product artifact is defined in the folder `${project.name}-product`
+https://github.com/axonivy-market/market-product/tree/master/%24%7Bproject.name%7D-product
 
 ## Product Files
 
@@ -20,60 +18,44 @@ Here are the steps on how your built product can be added to the official Axon I
   it in your readme with a relative link ```![myFancyFeature](doc/img/myScreen.png)```.
   Demo (## Demo) and Setup (## Setup) section will handled and promote in separate
   tabs in the market.
-- **logo.png**: An image displaying your product or brand icon. It will be used
-  on the market search overview page, in the header of the product detail page
-  and in the Axon Ivy Designer install wizard. The logo must be square shaped.
-- **meta.json**: The product meta file to describe your product integration into
+- **product.json**: The product json file to describe your product integration into
   the market and also the Designer install recipe. See the next section for
   details.
 
 
-## Product meta.json
+## product.json
 
-This file defines how your product is being integrated into the [Axon Ivy Market
-web](https://market.axonivy.com) interface and its install procedure.
+This file defines how your product will be installed when a user clicks on the
+`Install` button in the [Axon Ivy Market web](https://market.axonivy.com) interface.
 
-The meta.json must be written in JSON format. We recommend using an editor for this,
+The `product.json` must be written in JSON format. We recommend using an editor for this,
 such as VS Code.
 
 ### Minimal content
 
-You may copy the `meta.json` from an existing product, such as the Sftp-Connector [meta.json](https://github.com/axonivy/market/blob/master/market/connector/sftp/meta.json), and adapt it for
+You may copy the `product.json` from an existing product, such as the SFTP-Connector [product.json](https://github.com/axonivy-market/sftp-connector/blob/master/sftp-connector-product/product.json), and adapt it for
 your needs.
 
-The most important contents of a `meta.json` file are:
+The most important contents of a `product.json` file are:
 
 ```
 {
-	"id": "mytechnicalproductid",
-	"name": "Product name under which it should be published in the market",
-	"description": "Comprehensible short description",
-	"listed": false,
-	"vendor": "Axon Ivy AG",
-	"platformReview": "4.5",
-	"sourceUrl": "https://github.com/axonivy/market",
-	"language": "English",
-	"industry": "Cross-Industry",
-	"compatibility": "9.2+",
-	"type": "connector",
-	"tags": ["list", "of", "search", "tags" ],
-	"installers": [
-		{
-			....
-		}
-	]
+  "properties": {
+    ....
+  }
+  "installers": [ {
+    ....
+    }
+  ]
 }
 ```
 
-As `type` you need to choose one of "connector", "process", "solution" or "util".
-
 ### Custom installation
 
-Once you set the `id` and `name` of your product in the `meta.json` you can already
-simulate its installation into a real Designer. Use the `CTRL+ALT+I` combo in the
+You can simulate its installation into a real Designer. Use the `CTRL+ALT+I` combo in the
 Axon Ivy Designer to start the product installation from a custom source.
-Provide the path to your `meta.json` in URI compatible format (e.g.
-`file:/home/myuser/dev/market/market/connector/myconnector/meta.json`) and
+Provide the path to your `product.json` in URI compatible format (e.g.
+`file:/home/myuser/dev/market/market/connector/myconnector/product.json`) and
 proceed to the normal installation process by pressing `OK`.
 
 ### Product Installer Reference
