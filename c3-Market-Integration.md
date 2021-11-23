@@ -4,10 +4,8 @@ Here are the steps on how your built product can be added to the official Axon I
 
 ## Initiate
 
-To get into the Axon Ivy Market you need another Maven artifact called the product artifact. The product artifact includes the product files.
+To get into the Axon Ivy Market you need another Maven artifact called the *product artifact*. The product artifact includes the product files. If you started from the market product template, you can find it in the folder [MY-PRODUCT-NAME-product](https://github.com/axonivy-market/market-product/tree/master/MY-PRODUCT-NAMED-product). Replace the variable `MY-PRODUCT-NAME` in all files (`README.md`, `product.json`. `pom.xml`) and also in the name of the folder. 
 
-The product artifact is defined in the folder `${project.name}-product`
-https://github.com/axonivy-market/market-product/tree/master/%24%7Bproject.name%7D-product
 
 ## Product Files
 
@@ -19,15 +17,13 @@ https://github.com/axonivy-market/market-product/tree/master/%24%7Bproject.name%
   Demo (## Demo) and Setup (## Setup) section will handled and promote in separate
   tabs in the market.
 - **product.json**: The product json file to describe your product integration into
-  the market and also the Designer install recipe. See the next section for
-  details.
+  the Designer install recipe. See the next section for details.
 
 
 ## product.json
 
 This file defines how your product will be installed when a user clicks on the
 `Install` button in the [Axon Ivy Market web](https://market.axonivy.com) interface.
-
 The `product.json` must be written in JSON format. We recommend using an editor for this,
 such as VS Code.
 
@@ -50,6 +46,9 @@ The most important contents of a `product.json` file are:
 }
 ```
 
+If you have started from the template. You may just need to modify the `groupIds` (MY-GROUP-ID) and the `artifactIds` (MY-PRODUCT-NAME). The `product.json` out of the template will import a demo project into the Axon Ivy Designer workspace and adds the product itself as a maven dependency. This `product.json` will fit to 90% of the products.
+
+
 ### Custom installation
 
 You can simulate its installation into a real Designer. Use the `CTRL+ALT+I` combo in the
@@ -69,14 +68,23 @@ Ivy Platform: https://developer.axonivy.com/doc/dev/market-installer-reference/
 
 ## Deploy to maven artifactory
 
+All products are integrated with an maven artifactory. Basically you can 
+deploy to anywhere. But you may already use our setup. By default the GitHub
+Actions out of the template will deploy to the GitHub maven package repository.
+And we just have added a mirror of this (maven.axonivy.com). All what
+you need to do is to start a Release build.
+
+The release build will:
+
+1) Deploy the maven artifacts to the GitHub package registry
+2) Will tag your repository with the current version
+3) Will create a new PR to raise the version to the next development version, which you should approve and merge
+
+
 ## Publish & celebrate
 
 Once you made it to this point, you have already built your first market
-product. Please don't keep it private in your local fork, but fire us a pull
-request in order to integrate it into the official Axon Ivy Market.
+product. Please don't keep it private in your local fork, but create an issue [here](https://github.com/axonivy/market/issues)in 
+our Axon Ivy Market repository that we'll will publish to https://market.axonivy.com.
 
 It is a pure joy to share re-usable workflow products with the community!
-
-## How to get in the official market
---> Create a issue
-
