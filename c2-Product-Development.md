@@ -10,7 +10,7 @@ To be listed in this drawer, you have to mark your Callable SubProcess StartEven
 ![set-tag-connector](img/dev-assign-tag-connector.png)
 
 
-In addtion, you can make your connector start element more useful and appealing, by adding a description and assign a special icon to it. The icon and description will be shown in the end user's connector browser.
+In addition, you can make your connector start element more useful and appealing, by adding a description and assign a special icon to it. The icon and description will be shown in the end user's connector browser.
 ![set-icon](img/dev-assign-icon.png)
 
 # Demonstrate
