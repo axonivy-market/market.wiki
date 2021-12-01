@@ -81,7 +81,7 @@ The release build will:
 ## Publish & celebrate
 
 Once you made it to this point, you have already built your first market
-product. Please don't keep it private in your local fork, but create an issue [here](https://github.com/axonivy/market/issues) 
+product. Please don't keep it private in your local fork, but create an issue [here](https://github.com/axonivy-market/market/issues) 
 so that we can publish to the [Axon Ivy Market](https://market.axonivy.com)
 
 It is a pure joy to share re-usable workflow products with the community!
