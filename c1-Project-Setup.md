@@ -68,9 +68,9 @@ this code snippet to the `pom.xml` of your test project.
         <configuration>
           <skip>true</skip>
         </configuration>
-      </plugin>`
-    </plugins>`
-  </pluginManagement>`
+      </plugin>
+    </plugins>
+  </pluginManagement>
   ...
 </build>
 ```
