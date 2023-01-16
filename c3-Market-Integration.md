@@ -52,31 +52,28 @@ with your locally available version (e.g. `10.0.0-SNAPSHOT`).
 
 # Market Integration
 
-That it can be shown in the official market you need to deploy
-your product to a maven artifactory and we need to create a 
-new entry in the market.
+To list your product in the official market proceed as follow
 
-## Deploy to maven artifactory
+## Create a release
 
-All products are integrated with an maven artifactory. Basically you can 
-deploy to anywhere but we recommend to use our setup. By default the GitHub
-Actions in your repository out of the template will deploy to the GitHub maven package repository.
-And we just have added a mirror of this (maven.axonivy.com). All what
-you need to do is to start a release build.
+We can only serve released versions of your product. 
+If you are happy with our product and its documentation, 
+all you need to do is starting a release build pipeline
+from your 'Actions'.
 
 ![Release Build](https://github.com/axonivy/market/blob/master/doc/img/releaseBuild.png)
 
 The release build will:
 
-1) Deploy the maven artifacts to the GitHub package registry
+1) Deploy the maven artifacts to the GitHub package registry (which is mirrored under maven.axonivy.com)
 2) Will tag your repository with the current version
 3) Will create a new PR to raise the version to the next development version, which you should approve and merge
 
 
 ## Publish & celebrate
 
-Once you made it to this point, you have already built your first market
-product. Please don't keep it private in your local fork, but create an issue [here](https://github.com/axonivy-market/market/issues) 
-so that we can publish to the [Axon Ivy Market](https://market.axonivy.com)
+Once you made it to this point, you have already built your first market product. 
+Please don't keep it private in your local fork, but create an [onboard-to-market](https://github.com/axonivy-market/market/issues/new/choose) issue. 
+In order that we publish your product in the [Axon Ivy Market](https://market.axonivy.com)
 
 It is a pure joy to share re-usable workflow products with the community!
