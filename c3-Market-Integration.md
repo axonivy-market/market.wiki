@@ -9,7 +9,7 @@ To get into the Axon Ivy Market you need another Maven artifact called the *prod
 
 ## Product Files
 
-### The Market Product Documentation
+### Product Documentation
 
 The **README.md** is markdown formatted text file to promote and describe the features of
 your product. This readme will be shown on your product detail page. 
@@ -23,7 +23,7 @@ Demo (## Demo) and Setup (## Setup) section headers will be shown as separate ta
 
 ### Product Installer
 
-The **product.json**: Describes the installation of your product to an Axon Ivy Designer. 
+The **product.json** describes the installation of your product to an Axon Ivy Designer. 
 It will be processed, when a user clicks on the 
 `Install` button in the [Axon Ivy Market web](https://market.axonivy.com) interface.
 The `product.json` must be written in JSON format. We recommend using an editor, such as VS Code, for this.
