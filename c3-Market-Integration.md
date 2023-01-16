@@ -9,49 +9,44 @@ To get into the Axon Ivy Market you need another Maven artifact called the *prod
 
 ## Product Files
 
-- **README.md**: A markdown formatted text file to promote and describe the features of
-  your product. This readme will be shown on your product detail page. You may
-  refer to images, such as screenshots, within the file. Simply add such images
-  into the product directory (e.g. under ``doc/img/myScreen.png``) and include
-  it in your readme with a relative link ```![myFancyFeature](doc/img/myScreen.png)```.
-  Demo (## Demo) and Setup (## Setup) section will handled and promote in separate
-  tabs in the market.
-- **product.json**: The product json file to describe your product integration into
-  the Designer install recipe. This file defines how your product will be installed when a user clicks on the
-  `Install` button in the [Axon Ivy Market web](https://market.axonivy.com) interface.
-  The `product.json` must be written in JSON format. We recommend using an editor for this,
-  such as VS Code.
+### The Market Product Documentation
 
-  ### Minimal content
+The **README.md** is markdown formatted text file to promote and describe the features of
+your product. This readme will be shown on your product detail page. 
 
-  If you have started from the template. You may just need to modify the `groupIds` (MY-GROUP-ID) and the `artifactIds` (MY-PRODUCT-NAME). The `product.json` out of the template will import a demo project into the Axon Ivy Designer workspace and adds the product itself as a maven dependency. This `product.json` should fit to 90% of the products.
+You may refer to images, such as screenshots, within the file. Simply add such images
+into the product directory (e.g. under ``doc/img/myScreen.png``) and include
+it in your readme with a relative link ```![myFancyFeature](doc/img/myScreen.png)```.
 
-  The most important contents of a `product.json` file are:
+Demo (## Demo) and Setup (## Setup) section headers will be shown as separate tabs in the market.
 
-  ```
-  {
-    "properties": {
-      ....
-    }
-    "installers": [ {
-      ....
-      }
-    ]
-  }
-  ```
 
-  ### Custom installation
+### Product Installer
 
-  You can simulate its installation into a real Designer. Use the `CTRL+ALT+I` combo in the
-  Axon Ivy Designer to start the product installation from a custom source.
-  Provide the path to your `product.json` in URI compatible format (e.g.
-  `file:/home/myuser/dev/market/market/connector/myconnector/product.json`) and
-  proceed to the normal installation process by pressing `OK`.
+The **product.json**: Describes the installation of your product to an Axon Ivy Designer. 
+It will be processed, when a user clicks on the 
+`Install` button in the [Axon Ivy Market web](https://market.axonivy.com) interface.
+The `product.json` must be written in JSON format. We recommend using an editor, such as VS Code, for this.
 
-  ### Product Installer Reference
+#### How to adapt
 
-  The available installers can be found in the product documentation of the Axon
-  Ivy Platform: https://developer.axonivy.com/doc/dev/market-installer-reference/
+The default `product.json` from the template outlines all valid installer scenarios. You must customize it as follows:
+
+- Pick the installer you want to use, and modify the `groupIds` (MY-GROUP-ID) and the `artifactIds` (MY-PRODUCT-NAME) to match your product.
+- Remove installer sections, that you are not using.
+- Keep the dynamic `${version}` attribute. It refers the maven attribute which must be installed, and will be injected from the market according to the version, that the customer selected. 
+
+#### Custom installation
+
+You can simulate the installation into a real Designer locally. 
+
+- Install the state of your product in your local maven repo by running `mvn clean install` in the repository root.
+- In the Designer: use the `CTRL+ALT+I` key-combo to start the product installation from a custom source.
+- Provide the path to your `product.json` in URI compatible format (e.g.
+ `file:/home/myuser/dev/market/market/connector/myconnector/product.json`) and
+proceed to the normal installation process by pressing `OK`.
+- Before installing, expand the 'JSON' install block: replace all `${version}` occurrences 
+with your locally available version (e.g. `10.0.0-SNAPSHOT`).
 
 
 
