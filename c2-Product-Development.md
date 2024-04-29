@@ -1,7 +1,7 @@
 # Implement
 You need to implement your product in the main project created during the [Project-Setup](c1-Project-Setup). To implement your market product, you may use all the tools and feature of the Axon Ivy Designer, such as Maven dependencies, OpenAPI Rest Clients or pure Java.
 
-In order to make your features easy to reuse, you should add one or more Callable Sub Processes as wrappers for the features that can be used by consumers of your product.
+To facilitate the reuse of your functions, you should add one or more callable sub-processes as wrappers for the functions that can be used by the users of your product.
 
 ## Connectors
 In the Process Editor's Activity drawer there is a generic element called [Connector](https://dev.axonivy.com/doc/dev/designer-guide/process-modeling/process-elements/connector-browser.html). Most market products implement some kind of a connector to an existing third-party service or technology stack and should therefore be listed as connector element.
