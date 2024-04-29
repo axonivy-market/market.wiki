@@ -4,7 +4,7 @@ You need to implement your product in the main project created during the [Proje
 To facilitate the reuse of your functions, you should add one or more callable sub-processes as wrappers for the functions that can be used by the users of your product.
 
 ## Connectors
-In the Process Editor's Activity drawer there is a generic element called [Connector](https://dev.axonivy.com/doc/dev/designer-guide/process-modeling/process-elements/connector-browser.html). In the activity drawer of the process editor, there is a common element called connector. Most market products implement a connector to an existing third-party service or technology stack. These should be listed here as a connector element.
+In the activity drawer of the process editor, there is a common element called [Connector](https://dev.axonivy.com/doc/dev/designer-guide/process-modeling/process-elements/connector-browser.html). Most market products implement a connector to an existing third-party service or technology stack. These should be listed here as a connector element.
 
 To be listed in this drawer, you must mark your Callable SubProcess StartEvents as `connector`: Open the label editor of the start element and add the tag “Connector” on the [Name] tab (https://dev.axonivy.com/doc/dev/designer-guide/process-modeling/process-elements/common-tabs.html#name-tab).
 ![set-tag-connector](img/dev-assign-tag-connector.png)
