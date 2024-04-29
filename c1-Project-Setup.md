@@ -8,8 +8,8 @@ The following steps will help you to create your market product:
 1. Login to Github.com or create a new account if you do not have one yet.
 2. Create your own product repository by copying our [template](https://github.com/axonivy-market/market-product/generate).
 ![create](img/create-repo.png)
-3. Adjust the names in the `pom.xml` right in your browser
-    1. Click on the pom.xml and start editing
+3. Customize the names in the `pom.xml` directly in your browser
+    1. Click on `pom.xml` and start editing
     ![edit](img/pom-edit.png)
     1. Set your product `name` and `artifactId`
     ![edit](img/pom-name.png)
@@ -31,15 +31,15 @@ Create the new project from the previously imported module project.
 ![new](img/project-new-child.png)
 
 ### Main Project
-Create the main project that contains the product you want to share. Be careful that the name matches the one you entered in the pom.xml back in step 3.
+Create the main project that contains the product you want to share. Make sure that the name matches the name you entered in the “pom.xml” in step 3.
 ![new-main](img/project-new-wizard.png)
 
 ### Demo Project
-Create a demo project that demonstrates a valid use-case of your product. After clicking Next in the wizard, set the previously created project as dependency.
+Create a project that demonstrates a valid use-case of your product. After clicking Next in the wizard, set the previously created project as dependency.
 ![new-demo](img/project-wizard-new-demo.png)
 ![new-dep](img/project-wizard-new-demo-dependent.png)
 
-Go to `pom.xml` and change the version of your product to `${project.version}`. So you no longer need
+Go to `pom.xml` and change the version of your product to `${project.version}`. You no longer need
 to maintain the correct version here.
 
 ### Test Project
@@ -51,10 +51,10 @@ Create a test project (created using the `New Ivy Test Project` wizard) that ass
 1. Change the project name so it ends with `-test`.
 ![test-naming](img/project-new-test-naming.png)
 
-Go to `pom.xml` and change the version of your product to `${project.version}`. So you no longer need
+Again go to `pom.xml` and change the version of your product to `${project.version}`- so you no longer need
 to maintain the correct version here.
 
-To prevent that the test artifact gets deployed to the maven repository. Disable the deployment by adding
+To prevent that the test artifact gets deployed to the maven repository, disable the deployment by adding
 this code snippet to the `pom.xml` of your test project.
 
 ```
@@ -76,10 +76,10 @@ this code snippet to the `pom.xml` of your test project.
 ```
 
 ### Streamline versions
-In all 3 created projects, navigate to `pom.xml` and open the Deployment editor. Set the same project version as in the main module pom.xml (e.g. `9.2.0-SNAPSHOT`)
-It should likewise match a release of the Axon Ivy platform you are going to comply with.
+Navigate to “pom.xml” in all 3 created projects and open the deployment editor. Set the same project version as in the main pom.xml module (e.g. “9.2.0-SNAPSHOT”).
+It should match the version of the Axon Ivy platform you will be working with.
 
 ## Push to Remote
 1. Add, commit and push the created project files to Github.com. 
     1. A GitHub Action build will run automatically and verify that the projects can be built and published with Maven.
-1. Finally, you can start [implementing your product](c2-Product-Development), its demo and the tests.
+1. Now you can start with the [implementation of your product] (c2 product development), its demo use cases and the tests.
