@@ -4,30 +4,28 @@ You need to implement your product in the main project created during the [Proje
 To facilitate the reuse of your functions, you should add one or more callable sub-processes as wrappers for the functions that can be used by the users of your product.
 
 ## Connectors
-In the Process Editor's Activity drawer there is a generic element called [Connector](https://dev.axonivy.com/doc/dev/designer-guide/process-modeling/process-elements/connector-browser.html). Most market products implement some kind of a connector to an existing third-party service or technology stack and should therefore be listed as connector element.
+In the Process Editor's Activity drawer there is a generic element called [Connector](https://dev.axonivy.com/doc/dev/designer-guide/process-modeling/process-elements/connector-browser.html). In the activity drawer of the process editor, there is a common element called connector. Most market products implement a connector to an existing third-party service or technology stack. These should be listed here as a connector element.
 
-To be listed in this drawer, you have to mark your Callable SubProcess StartEvents as `connector` natured: Open the Inscription Editor of the start element and add the `connector` tag in the [Name tab](https://dev.axonivy.com/doc/dev/designer-guide/process-modeling/process-elements/common-tabs.html#name-tab).
+To be listed in this drawer, you must mark your Callable SubProcess StartEvents as `connector`: Open the label editor of the start element and add the tag “Connector” on the [Name] tab (https://dev.axonivy.com/doc/dev/designer-guide/process-modeling/process-elements/common-tabs.html#name-tab).
 ![set-tag-connector](img/dev-assign-tag-connector.png)
 
-
-In addition, you can make your connector start element more useful and appealing, by adding a description and assign a special icon to it. The icon and description will be shown in the end user's connector browser.
+You can also make the start element of your connector more useful and appealing by adding a description and assigning it a special icon. The icon and description are displayed in the end user's connection browser.
 ![set-icon](img/dev-assign-icon.png)
 
-# Demonstrate
-Market products should expose their feature-set for all market customers in a comprehensive way. Therefore, you should add a Demo process and maybe some Html Dialogs that show helpful use-cases of your product.
+# Demonstrate the features
+Market products should demonstrate their functionality in an easily understandable way. You should therefore add a demo process and perhaps some html dialogs that show helpful use cases of your product.
 
-Demo processes must reside in the `-demo` project created during the setup phase. In addition, the main Request Start should be flagged as such with the  `DEMO` tag in order to be automatically openend and presented to the user of your connector after running the product installation process.
+Demo processes must be located in the `-demo` project created during the [Project-Setup](c1-Project-Setup). In addition, the main “Start” request should be tagged “DEMO” so that it is automatically opened and displayed to the user of your connector after the product installation.
 
 ![set-tag-demo](img/dev-assign-tag-demo.png)
 
+Try to create a demo that requires little or no manual setup so that other interested parties can quickly try your product.
 
-Try to build a demo that requires small or no manual setup effort so that interested customers can quickly experiment with your product.
-
-If your Demo includes Html Dialogs, please use a `frame` based layout for your dialogs. This way, it neatly integrates into any version of the Axon Ivy Portal.
+If your demo includes Html dialogs, please use a `frame` based layout for your  dialogs. In this way, it can be easily integrated into any version of the Axon Ivy Portal.
 
 ![frame-layout](img/dev-demo-hd-layout.png)
 
 # Quality
-Products promoted in the Axon Ivy Market should go through thorough quality tests to meet our customers expectations. To keep the quality high as the product evolves, automated unit or integration tests are a must. Fortunately, the Axon Ivy Platform offers many ways to write fast and effective tests. Refer to our [Testing Concepts](https://dev.axonivy.com/doc/9.2/concepts/testing/index.html) chapter for a more information about testing.
+The products offered on the Axon Ivy Market are subjected to thorough quality control. Automated unit and integration tests are a must in order to maintain a high level of quality in the further development of the product. Fortunately, the Axon Ivy Platform offers many ways to write fast and effective tests. You can find more information about testing in chapter [Test concepts](https://dev.axonivy.com/doc/9.2/concepts/testing/index.html).
 
-Furthermore, you do not need to spend any extra effort to setup build jobs for your tests. A Maven build will run on each and every push to your product repository, thanks to the GitHub Actions infrastructure you inherited from the market-product template repository.
+Furthermore, you don't have to put any extra effort into setting up build jobs for your tests. A Maven build is executed every time you push to your product repository, thanks to the GitHub action infrastructure you inherited from the market-product template repository.
