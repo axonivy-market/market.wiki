@@ -10,7 +10,7 @@ The following steps will help you to create your market product.
 1. Login to Github.com or create a new account if you do not have one yet.
 2. Create your own product repository by copying our [template](https://github.com/axonivy-market/market-product/generate).
 ![create](img/create-repo.png)
-3. Customize the names in the `pom.xml` directly in your browser
+3. Customize the `project.name` and `artefactID` in the `pom.xml` directly in your browser
     1. Click on `pom.xml` and start editing
     ![edit](img/pom-edit.png)
     1. Set your product `name` and `artifactId`
