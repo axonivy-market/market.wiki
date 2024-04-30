@@ -4,7 +4,7 @@ Anything that can be coded and wrapped in an Ivy project can be offered as marke
 
 A good example of how a market product needs to be set up is the [A-Trust](https://github.com/axonivy-market/a-trust-connector) connector. You can refer to this connector if you're unsure about implementing your product.
 
-The following steps will help you to create your market product:
+The following steps will help you to create your market product.
 
 ## Initialize a new repository
 1. Login to Github.com or create a new account if you do not have one yet.
