@@ -1,6 +1,6 @@
 # Contributing to the Axon Ivy Market
 
-You want to share your product in the Axon Ivy Market? Then this guide is for
+You want to share your new product in the Axon Ivy Market? This might be a new connector, a demo of a particularly smart Axon Ivy solution or any other piece of software in the context of axon ivy that you would like to share with the community. Then this guide is for
 you. It covers the most important steps required to develop and publish your own market product.
 
 1. [Project-Setup](c1-Project-Setup)
