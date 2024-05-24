@@ -1,5 +1,5 @@
 # Implement
-You need to implement your product in the main project created during the [Project-Setup](c1-Project-Setup). To implement your market product, you may use all the tools and features of the Axon Ivy Designer, such as Maven dependencies, OpenAPI Rest Clients or pure Java.
+You must implement your product in the main project that was created during the [project setup](c1-Project-Setup). To implement your market product, you may use all the tools and features of the Axon Ivy Designer, such as Maven dependencies, OpenAPI Rest Clients or pure Java.
 
 To facilitate the reuse of your functions, you should add one or more callable sub-processes as wrappers for the functions that can be used by the users of your product.
 
