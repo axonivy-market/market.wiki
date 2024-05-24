@@ -6,7 +6,7 @@ To facilitate the reuse of your functions, you should add one or more callable s
 ## Connectors
 In the activity drawer of the process editor, there is a common element called [Connector](https://dev.axonivy.com/doc/dev/designer-guide/process-modeling/process-elements/connector-browser.html). Most market products implement a connector to an existing third-party service or technology stack. These should be listed here as a connector element.
 
-To be listed in this drawer, you must mark your Callable SubProcess StartEvents as `connector`: Open the label editor of the start element and add the tag “Connector” on the [Name tab](https://dev.axonivy.com/doc/dev/designer-guide/process-modeling/process-elements/common-tabs.html#name-tab).
+To be listed in this drawer, you must mark your Callable SubProcess StartEvents as `connector`: Open the label editor of the start element and add the tag “connector” on the [Name tab](https://dev.axonivy.com/doc/dev/designer-guide/process-modeling/process-elements/common-tabs.html#name-tab).
 ![set-tag-connector](img/dev-assign-tag-connector.png)
 
 You can also make the start element of your connector more useful and appealing by adding a description and assigning it a special icon. The icon and description are displayed in the end user's connection browser.
