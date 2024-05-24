@@ -1,6 +1,6 @@
 # Product
 
-The following describes how your own developed product can be added to the official Axon Ivy Market
+The following describes how your self-developed product can be added to the official Axon Ivy Market.
 
 ## Initiate
 
