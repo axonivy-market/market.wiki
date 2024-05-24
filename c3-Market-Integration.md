@@ -47,7 +47,12 @@ You can test the installation in your local designer:
 
 To publish your product in the official [Axon Ivy Market Homepage](https://market.axonivy.com/) proceed as follow
 
-## Create a release
+## Publish 
+
+If you have made it to this point, you have already built your first market product. 
+Please do not keep it private in your local fork, but create an [onboard-to-market](https://github.com/axonivy-market/market/issues/new/choose) issue so that we can publish your product on the [Axon Ivy Market](https://market.axonivy.com)
+
+## Create a release & celebrate
 
 We can only provide approved versions of your product. 
 
@@ -62,10 +67,7 @@ The release build will:
 3) Create a new pull request to increment the version to the next development version, which you should then approve and merge.
 
 
-## Publish & celebrate
 
-If you have made it to this point, you have already built your first market product. 
-Please do not keep it private in your local fork, but create an [onboard-to-market](https://github.com/axonivy-market/market/issues/new/choose) issue so that we can publish your product on the [Axon Ivy Market](https://market.axonivy.com)
 
 It's immensely gratifying to share reusable workflow products with the Axon Ivy community!
 
