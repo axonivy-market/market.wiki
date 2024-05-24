@@ -84,4 +84,4 @@ It should match the version of the Axon Ivy platform you will be working with.
 ## Push to Remote
 1. Add, commit and push the created project files to Github.com. 
     1. A GitHub Action build will run automatically and verify that the projects can be built and published with Maven.
-1. Now you can start with the [implementation of your product] (c2 product development), its demo use cases and the tests.
+1. Now you can start with the [implementation of your product](https://github.com/axonivy-market/market/wiki/c2-Product-Development), its demo use cases and the tests.
