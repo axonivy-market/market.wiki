@@ -15,7 +15,7 @@ You can also make the start element of your connector more useful and appealing 
 # Demonstrate the features
 Market products should demonstrate their functionality in an easily understandable way. You should therefore add a demo process and perhaps some html dialogs that show helpful use cases of your product.
 
-Demo processes must be located in the `-demo` project created during the [Project-Setup](c1-Project-Setup). In addition, the main “Start” request should be tagged “DEMO” so that it is automatically opened and displayed to the user of your connector after the product installation.
+Demo processes must be located in the `-demo` project created during the [Project-Setup](c1-Project-Setup). In addition, the main “Start” request should be tagged “demo” so that it is automatically opened and displayed to the user of your connector after the product installation.
 
 ![set-tag-demo](img/dev-assign-tag-demo.png)
 
