@@ -51,8 +51,7 @@ To publish your product in the official [Axon Ivy Market Homepage](https://marke
 
 We can only provide approved versions of your product. 
 
-If you are happy with your product and its documentation, all you need to do is start a release build pipeline from your 'actions'.
-
+If you are happy with your product and its documentation, you simply need to initiate a release build pipeline from your 'actions'.
 
 ![Release Build](https://github.com/axonivy/market/blob/master/doc/img/releaseBuild.png)
 
