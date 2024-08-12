@@ -2,7 +2,9 @@
 
 Anything that can be coded and wrapped in an Ivy project can be offered as market product. To distribute it in a safe and effective way, the product must be provided to be usable in a Maven-compatible workspace. The code, its build infrastructure and the target repository are made available (free of charge) on Github.
 
-A good example of how a market product needs to be set up is the [A-Trust](https://github.com/axonivy-market/a-trust-connector) connector. You can refer to this connector if you're unsure about implementing your product.
+A good example of how a market product needs to be set up is the [Adobe Acrobat](https://market.axonivy.com/adobe-acrobat-connector) connector. You can refer to this connector if you're unsure about implementing your product.
+
+**ℹ️ Info**: For connectors use native REST API. Only use SDK if it provides more features or is a lot easier to implement and is less than 50 MB
 
 The following steps will help you to create your market product.
 
