@@ -14,7 +14,9 @@ The **README.md** is a markdown-formatted text file designed to promote and desc
 
 Feel free to reference images, such as screenshots, within the file. Just add these images to the product directory (e.g. under ``doc/img/myScreen.png``) and incorporate them into your  **Readme.md** with a relative link ```![myFancyFeature](doc/img/myScreen.png)```.
 
-Demo (## Demo) and Setup (## Setup) section headers will be shown as separate tabs - please do not change these headings and do not add any further headings (you are welcome to add subsections).
+Demo (## Demo) and Setup (## Setup) section headers will be shown as separate tabs - please do not change the name or order of these headings and do not add any further headings (allthough you are welcome to add **subsections**).
+
+
 
 
 ### Product Installer
