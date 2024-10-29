@@ -14,6 +14,8 @@ The **README.md** is a markdown-formatted text file designed to promote and desc
 
 Feel free to reference images, such as screenshots, within the file. Just add these images to the product directory (e.g. under ``doc/img/myScreen.png``) and incorporate them into your  **Readme.md** with a relative link ```![myFancyFeature](doc/img/myScreen.png)```.
 
+You may also use any emoticons as desired to enhance readability 😊✨📷.
+
 Demo (`## Demo`) and Setup (`## Setup`) section headers will be shown as separate tabs - please do not change the name or order of these headings and do not add any further headings (allthough you are welcome to add **subsections**).
 
 Please provide a German translation also in **README_DE.md**. Translate at least the first chapter of the Readme.md to German (so everything until the section `## Demo`). If you add no `## Demo` and/or `## Setup` section to this file these content will be displayed in English (which is fine). On the other hand, if you provide a translation for these chapters also we will include them on our [market-homepage](https://market.axonivy.com/) also.
