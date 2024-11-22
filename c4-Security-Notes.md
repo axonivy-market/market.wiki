@@ -1,5 +1,4 @@
 ![Axon Ivy Banner - Mountain in Summer](https://github.com/axonivy-market/market/blob/master/.github/mountain_banner_summer.png)  
-# Security Notes
 
 When you clone the market template repository from GitHub,
  these security configurations are enabled by default to enhance the security of your cloned repository.
