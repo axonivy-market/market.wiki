@@ -1,0 +1,56 @@
+![Axon Ivy Banner - Mountain in Summer](https://github.com/axonivy-market/market/blob/master/.github/mountain_banner_summer.png)  
+# Security Notes
+
+When you clone the market template repository from GitHub,
+ these security configurations are enabled by default to enhance the security of your cloned repository.
+![image](https://github.com/user-attachments/assets/28d12105-d0c9-401e-9c6b-ee8dcd27475f)
+  
+## Reporting a Vulnerability
+* What It Is:  
+A SECURITY.md file in the repository that provides guidelines for reporting vulnerabilities. It helps users and contributors understand how to disclose security issues responsibly.
+
+* Why It’s Important:  
+Ensures that security vulnerabilities are reported directly to the maintainers instead of being disclosed publicly, reducing the risk of exploitation.
+
+## Security Advisories
+* What It Is:  
+Allows maintainers to create and manage private discussions around vulnerabilities. Once resolved, advisories can be turned into public security updates.
+  
+* Why It’s Important:  
+Helps to address vulnerabilities discreetly, minimizing potential risk before the patch is deployed.  
+
+* Example workflow:  
+Identify the vulnerability.  
+Discuss and develop a fix.  
+Publish a patched release.  
+Share details of the vulnerability publicly through the advisory.  
+* Integration Options:  
+Use tools like GitHub Actions to automate notifications about advisories to users of your repository.  
+
+## Dependabot Alerts
+* What It Is:  
+Automatically scans your repository for vulnerable dependencies and notifies maintainers when issues are detected.
+
+* Why It’s Important:  
+Ensures your project uses safe versions of libraries and tools, reducing the risk of supply chain attacks.
+
+## Code Scanning Alerts  
+* What It Is:  
+Analyzes your codebase to detect vulnerabilities, insecure coding patterns, and errors using tools like CodeQL or third-party scanners.
+
+* Why It’s Important:  
+Identifies and fixes security risks in your code early during development.
+
+## Secret Scanning Alerts  
+* What it is:  
+Detects sensitive information (e.g., API keys, tokens, passwords) accidentally committed to your repository.  
+
+* Why It’s Important:  
+Exposed secrets can compromise your system or give unauthorized access to malicious actors.  
+
+* How It Works:  
+Scans committed code for patterns matching known sensitive information formats (like AWS keys).
+Blocks pushing until all violations are resolved.
+Alerts are sent to repository maintainers for remediation.  
+
+By taking advantage of these built-in security configurations, your repository will be better protected from common vulnerabilities, providing peace of mind during development.
