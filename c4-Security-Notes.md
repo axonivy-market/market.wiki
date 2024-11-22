@@ -31,6 +31,11 @@ Analyzes your codebase to detect vulnerabilities, insecure coding patterns. We'r
 
 * Why It’s Important:  
 Identifies and fixes security risks in your code early during development.
+* How to Configure:  
+Navigate to Settings → Code security and analysis → Enable Code scanning.  
+Default configuration is applied. For advance configurations, add a CodeQL workflow to your repository, example:    
+![image](https://github.com/user-attachments/assets/fcb48083-a9c1-45ab-b901-fd207938a529)  
+This workflow runs whenever code is pushed or a pull request is created.  
 
 ## Secret Scanning Alerts  
 * What it is:  
