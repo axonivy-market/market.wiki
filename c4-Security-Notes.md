@@ -18,14 +18,6 @@ Allows maintainers to create and manage private discussions around vulnerabiliti
 * Why It’s Important:  
 Helps to address vulnerabilities discreetly, minimizing potential risk before the patch is deployed.  
 
-* Example workflow:  
-Identify the vulnerability.  
-Discuss and develop a fix.  
-Publish a patched release.  
-Share details of the vulnerability publicly through the advisory.  
-* Integration Options:  
-Use tools like GitHub Actions to automate notifications about advisories to users of your repository.  
-
 ## Dependabot Alerts
 * What It Is:  
 Automatically scans your repository for vulnerable dependencies and notifies maintainers when issues are detected.
@@ -35,7 +27,7 @@ Ensures your project uses safe versions of libraries and tools, reducing the ris
 
 ## Code Scanning Alerts  
 * What It Is:  
-Analyzes your codebase to detect vulnerabilities, insecure coding patterns, and errors using tools like CodeQL or third-party scanners.
+Analyzes your codebase to detect vulnerabilities, insecure coding patterns. We're using CodeQL by default.
 
 * Why It’s Important:  
 Identifies and fixes security risks in your code early during development.
@@ -43,9 +35,10 @@ Identifies and fixes security risks in your code early during development.
 ## Secret Scanning Alerts  
 * What it is:  
 Detects sensitive information (e.g., API keys, tokens, passwords) accidentally committed to your repository.  
+Push Protection is enabled along with Secret Scanning for commits blocking.  
 
 * Why It’s Important:  
-Exposed secrets can compromise your system or give unauthorized access to malicious actors.  
+Exposed secrets can compromise your system or give unauthorized access to malicious actors.   
 
 * How It Works:  
 Scans committed code for patterns matching known sensitive information formats (like AWS keys).
