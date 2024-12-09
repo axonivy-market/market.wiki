@@ -34,7 +34,45 @@ Identifies and fixes security risks in your code early during development.
 * How to Configure:  
 Navigate to Settings → Code security and analysis → Enable Code scanning.  
 Default configuration is applied. For advance configurations, add a CodeQL workflow to your repository, example:    
-![image](https://github.com/user-attachments/assets/fcb48083-a9c1-45ab-b901-fd207938a529)  
+```
+name: "CodeQL Analysis"
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '30 1 * * 1' # Weekly scan on Monday at 1:30 AM
+
+jobs:
+  analyze:
+    name: Analyze Code
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [ 'javascript', 'python', 'java' ] # Add your languages here
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    - name: Initialize CodeQL
+      uses: github/codeql-action/init@v2
+      with:
+        languages: ${{ matrix.language }}
+
+    - name: Build code
+      run: |
+        # Add build commands specific to your project
+        echo "No build required"
+
+    - name: Perform CodeQL Analysis
+      uses: github/codeql-action/analyze@v2
+
+```
 This workflow runs whenever code is pushed or a pull request is created.  
 
 ## Secret Scanning Alerts  
