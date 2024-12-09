@@ -39,11 +39,9 @@ name: "CodeQL Analysis"
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   pull_request:
-    branches: [main]
-  schedule:
-    - cron: '30 1 * * 1' # Weekly scan on Monday at 1:30 AM
+    branches: [master]
 
 jobs:
   analyze:
