@@ -33,7 +33,7 @@ Analyzes your codebase to detect vulnerabilities, insecure coding patterns. We'r
 Identifies and fixes security risks in your code early during development.
 * How to Configure:  
 Navigate to Settings → Code security and analysis → Enable Code scanning.  
-Default configuration is applied. For advance configurations, add a CodeQL workflow to your repository, example:    
+Default configuration is applied. For advance configurations, add a CodeQL workflow to `/.github/workflows/` on your repository, example:    
 ```
 name: "CodeQL Analysis"
 
