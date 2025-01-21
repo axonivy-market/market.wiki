@@ -14,7 +14,7 @@ The **README.md** is a markdown-formatted text file designed to promote, highlig
 
 #### Visuals Leverage
 
-Enhance README files with visuals like screenshots or GIF. Just add these images to the product directory (e.g. under ``doc/img/my-screen.png``) and incorporate them into your **README.md** with a relative link ```![My Fancy Feature](doc/img/my-screen.png)```.
+Enhance README files with visuals like screenshots or GIFs. Just add these images to the product directory (e.g. under ``doc/img/my-screen.png``) and incorporate them into your **README.md** with a relative link ```![My Fancy Feature](doc/img/my-screen.png)```.
 
 Use alerts to make crucial information stand out. These visually distinctive blocks improve readability and highlight important details:
 
@@ -26,12 +26,14 @@ Use alerts to make crucial information stand out. These visually distinctive blo
 
 And feel free to include emoticons as desired to enhance readability 😊✨📷.
 
-#### Demo and Setup Sections Maintenance
+#### Sections Maintenance
 
 The Demo (`## Demo`) and Setup (`## Setup`) section headers will be shown as separate tabs on the product detail page. To ensure consistency and functionality:
 
 - Keep these section headers intact and in order.
 - Add **subsections** if needed, but avoid introducing additional top-level headings.
+
+#### File Enhancement
 
 **README_DE.md** offers the same content as **README.md** in German, enhance the experience for our German-speaking users. You don’t need to worry about creating the German version — Octopus team is responsible for managing and providing the translation.
 
@@ -42,12 +44,37 @@ Guidelines for contributions:
 - If `## Demo` or `## Setup` sections are missing in **README_DE.md**, the English content will be displayed by default, which is fine.
 - If you translate these sections, they will appear in German on our [Marketplace Website](https://market.axonivy.com/).
 
+#### README Preview
+
+We understand that providing well-prepared README files when introducing a new product or announcing a new feature can be a challenge. While GitHub renders your README file perfectly, issues such as broken formatting or missing styling may arise when it's published on your product's marketplace page. This discrepancy is often due to the differences in how the GitHub UI and the marketplace display Markdown content.
+
+To help address this, we are introducing a **README Preview Tool**. This tool allows you to upload your Maven build output package (i.e., your **MY-PRODUCT-NAME-product.zip**) and instantly preview how your README file will appear on the marketplace. By doing so, you can ensure that your README's structure, styling, and content render as intended before releasing your product to customers.
+
+With this tool, you can take the guesswork out of README formatting and deliver a polished, professional product experience for your customers.
+
+How to use this tool:
+
+- Navigate to the product project directory from the terminal, and build the latest version (e.g. open-weather-connector-product of [Open Weather](https://github.com/axonivy-market/open-weather-connector)) by the following command:
+`mvn clean install`
+![command](https://github.com/user-attachments/assets/9396a593-53e3-44c5-be71-ddcef3d745cb)
+
+
+- Access to Release Preview Tools via this link: [Release Preview Tool](https://market.axonivy.com/release-preview)
+![preview-page](https://github.com/user-attachments/assets/36b4f5be-acfb-420a-af4a-ba8a627dfa0d)
+
+
+- Upload product artifact in ZIP format (e.g. open-weather-connector-product.zip) which is the output of maven build.
+![upload](https://github.com/user-attachments/assets/e6e82f58-0ddd-4d6d-83fb-c0f088dbe0d6)
+
+- The page will render exactly what our product details look like after onboarding it to the market.
+![preview-result](https://github.com/user-attachments/assets/b2be06c6-4f2c-482c-8bab-d51b6e6faec0)
+
 
 ### Product Installer
 
 The **product.json** describes the installation of your product to an Axon Ivy Designer. 
 It will be processed, when a user clicks on the 
-`Install` button in the [Axon Ivy Market web](https://market.axonivy.com) interface.
+`Install` button in the [Axon Ivy Market Website](https://market.axonivy.com) interface.
 The `product.json` must be written in JSON format. We suggest utilizing an editor like VS Code for this task.
 
 #### How to adapt
