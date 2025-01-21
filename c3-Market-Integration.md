@@ -4,21 +4,43 @@ The following describes how your self-developed product can be added to the offi
 
 ## Initiate
 
-To publish your product in the Axon Ivy Market, you need another Maven artifact, the *product artifact*. The product artifact contains the product files. You will find these in the folder [MY-PRODUCT-NAME-product](https://github.com/axonivy-market/market-product/tree/master/MY-PRODUCT-NAMED-product). Replace the variable `MY-PRODUCT-NAME` in all files (`README.md`, `product.json`. `pom.xml`) and also in the name of the folder. 
+To publish your product in the Axon Ivy Market, you need another Maven artifact, the *product artifact*. The product artifact contains the product files. You will find these in the folder [MY-PRODUCT-NAME-product](https://github.com/axonivy-market/market-product/tree/master/MY-PRODUCT-NAME-product). Replace the variable `MY-PRODUCT-NAME` in all files (`README.md`, `README_DE.md`, `product.json`, `pom.xml`) and also in the name of the folder. 
 
 ## Product Files
 
 ### Product Documentation
 
-The **README.md** is a markdown-formatted text file designed to promote and describe the features of your product. This readme will be displayed on your product detail page.
+The **README.md** is a markdown-formatted text file designed to promote, highlight your product's features and provide useful setup instructions. These README files are prominently displayed on your product detail page, making them a key tool to communicate with users.
 
-Feel free to reference images, such as screenshots, within the file. Just add these images to the product directory (e.g. under ``doc/img/myScreen.png``) and incorporate them into your  **Readme.md** with a relative link ```![myFancyFeature](doc/img/myScreen.png)```.
+#### Visuals Leverage
 
-You may also use any emoticons as desired to enhance readability 😊✨📷.
+Enhance README files with visuals like screenshots or GIF. Just add these images to the product directory (e.g. under ``doc/img/my-screen.png``) and incorporate them into your **README.md** with a relative link ```![My Fancy Feature](doc/img/my-screen.png)```.
 
-Demo (`## Demo`) and Setup (`## Setup`) section headers will be shown as separate tabs - please do not change the name or order of these headings and do not add any further headings (allthough you are welcome to add **subsections**).
+Use alerts to make crucial information stand out. These visually distinctive blocks improve readability and highlight important details:
 
-Please provide a German translation also in **README_DE.md**. Translate at least the first chapter of the Readme.md to German (so everything until the section `## Demo`). If you add no `## Demo` and/or `## Setup` section to this file these content will be displayed in English (which is fine). On the other hand, if you provide a translation for these chapters also we will include them on our [market-homepage](https://market.axonivy.com/) also.
+> [!IMPORTANT]  
+> Key information necessary for users to succeed.
+
+> [!TIP]
+> Helpful insights to enhance user success.
+
+And feel free to include emoticons as desired to enhance readability 😊✨📷.
+
+#### Demo and Setup Sections Maintenance
+
+The Demo (`## Demo`) and Setup (`## Setup`) section headers will be shown as separate tabs on the product detail page. To ensure consistency and functionality:
+
+- Keep these section headers intact and in order.
+- Add **subsections** if needed, but avoid introducing additional top-level headings.
+
+**README_DE.md** offers the same content as **README.md** in German, enhance the experience for our German-speaking users. You don’t need to worry about creating the German version — Octopus team is responsible for managing and providing the translation.
+
+However, we warmly welcome contributions! If you'd like to help with the translation, you don’t need to translate the entire file. Translating at least the first chapter (everything up to the `## Demo` section) is a great start.
+
+Guidelines for contributions:
+
+- If `## Demo` or `## Setup` sections are missing in **README_DE.md**, the English content will be displayed by default, which is fine.
+- If you translate these sections, they will appear in German on our [Marketplace Website](https://market.axonivy.com/).
 
 
 ### Product Installer
@@ -32,31 +54,29 @@ The `product.json` must be written in JSON format. We suggest utilizing an edito
 
 The default `product.json` from the template outlines all valid installer scenarios. You must customize it as follows:
 
-- Pick the installer you want to use, and modify the `groupIds` (MY-GROUP-ID) and the `artifactIds` (MY-PRODUCT-NAME) to match your product.
+- Pick the installer you want to use, and modify the `groupId`(s) (MY-GROUP-ID) and the `artifactId`(s) (MY-PRODUCT-NAME) to match your product.
 - Remove installer sections, you are not using.
 - Keep the dynamic `${version}` attribute. It refers to the Maven attribute that needs to be installed and will be injected from the market based on the version selected by the customer.
 
-#### Custom installation
+#### Custom Installation
 
 You can test the installation in your local designer:
 
 - Install the state of your product in your local maven repo by running `mvn clean install` in the repository root.
-- In the Designer: use the `CTRL+ALT+I` key-combo to start the product installation from a custom source.
+- In the Designer: use the `CTRL+ALT+I` key-combo to start the product installation from a custom source. Please note that this key-combo only functions if the Designer workspace already contains projects.
 - Provide the path to your `product.json` in URI compatible format (e.g.
  `file:/home/myuser/dev/market/market/connector/myconnector/product.json`) and proceed to the installation process by pressing `OK`.
-- Before installing, expand the 'JSON' install block: replace all `${version}` occurrences with your locally available version (e.g. `10.0.0-SNAPSHOT`).
+- Before installing, expand the 'JSON' install block: replace all `${version}` occurrences with your locally available version (e.g. `12.0.0-SNAPSHOT`).
 
 
 # Market Integration
 
-To publish your product in the official [Axon Ivy Market Homepage](https://market.axonivy.com/) proceed as follow
-
 ## Publish 
 
 If you have made it to this point, you have already built your first market product. 
-Please do not keep it private in your local fork, but create an [onboard-to-market](https://github.com/axonivy-market/market/issues/new/choose) issue so that we can publish your product on the [Axon Ivy Market](https://market.axonivy.com)
+Please do not keep it private but create an [onboard-to-market](https://github.com/axonivy-market/market/issues/new/choose) issue so that we can publish your product on the official [Axon Ivy Market Homepage](https://market.axonivy.com)
 
-## Create a release & celebrate
+## Create a release & Celebrate
 
 We can only provide approved versions of your product. 
 
