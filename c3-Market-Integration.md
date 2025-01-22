@@ -70,6 +70,33 @@ How to use this tool:
 ![preview-result](https://github.com/user-attachments/assets/b2be06c6-4f2c-482c-8bab-d51b6e6faec0)
 
 
+### Variables Configuration
+To guide users on configuring dynamic variables for your product, you can reference the `config/variables.yaml` file by mentioning it in README files. This helps those who download your product understand where to set up runtime configurations.
+
+```
+@variables.yaml@
+```
+
+Then, update the *properties* and *target* sections in the `pom.xml` file. This will instruct the system to recognize and render the variables block code appropriately.
+
+```
+<properties>
+    <variables.yaml.file>../slack-connector/config/variables.yaml</variables.yaml.file>
+</properties>
+
+...
+
+<target>
+    ...
+    <copy todir="${project.build.directory}">
+		<fileset dir="." includes="README*.md" />
+	</copy>
+    <loadfile property="variables.yaml" srcFile="${variables.yaml.file}" encoding="UTF-8" failonerror="false" />
+    <replace file="${project.build.directory}/README.md" token="@variables.yaml@" value="${variables.yaml}" />
+    <replace file="${project.build.directory}/README_DE.md" token="@variables.yaml@" value="${variables.yaml}" />
+</target>
+```
+
 ### Product Installer
 
 The **product.json** describes the installation of your product to an Axon Ivy Designer. 
@@ -84,6 +111,7 @@ The default `product.json` from the template outlines all valid installer scenar
 - Pick the installer you want to use, and modify the `groupId`(s) (MY-GROUP-ID) and the `artifactId`(s) (MY-PRODUCT-NAME) to match your product.
 - Remove installer sections, you are not using.
 - Keep the dynamic `${version}` attribute. It refers to the Maven attribute that needs to be installed and will be injected from the market based on the version selected by the customer.
+![product-json](https://github.com/user-attachments/assets/7ca1699d-35de-4826-8531-da4a20c510c9)
 
 #### Custom Installation
 
@@ -92,7 +120,7 @@ You can test the installation in your local designer:
 - Install the state of your product in your local maven repo by running `mvn clean install` in the repository root.
 - In the Designer: use the `CTRL+ALT+I` key-combo to start the product installation from a custom source. Please note that this key-combo only functions if the Designer workspace already contains projects.
 - Provide the path to your `product.json` in URI compatible format (e.g.
- `file:/home/myuser/dev/market/market/connector/myconnector/product.json`) and proceed to the installation process by pressing `OK`.
+ `file:/home/myuser/dev/market/market/connector/slack-connector/slack-connector-product/product.json` or `file:/home/myuser/dev/market/market/util/db-utils/db-utils-product/product.json`) and proceed to the installation process by pressing `OK`.
 - Before installing, expand the 'JSON' install block: replace all `${version}` occurrences with your locally available version (e.g. `12.0.0-SNAPSHOT`).
 
 

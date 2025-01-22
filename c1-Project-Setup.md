@@ -2,7 +2,7 @@
 
 Anything that can be coded and wrapped in an Ivy project can be offered as market product. To distribute it in a safe and effective way, the product must be provided to be usable in a Maven-compatible workspace. The code, its build infrastructure and the target repository are made available (free of charge) on Github.
 
-A good example of how a market product needs to be set up is the [Adobe Acrobat](https://market.axonivy.com/adobe-acrobat-connector) connector. You can refer to this connector if you're unsure about implementing your product.
+A good example of how a market product needs to be set up is the [Adobe Acrobat](https://market.axonivy.com/adobe-acrobat-connector) connector for connectors and [DB Utils](https://github.com/axonivy-market/db-utils) for utilities. You can refer to this connector/utility if you're unsure about implementing your product.
 
 **ℹ️ Info**: For connectors use native REST API. Only use SDK if it provides more features or is a lot easier to implement and is less than 50 MB
 
@@ -10,20 +10,30 @@ The following steps will help you to create your market product.
 
 ## Initialize a new repository
 1. Login to Github.com or create a new account if you do not have one yet.
-2. Create your own product repository by copying our [template](https://github.com/axonivy-market/market-product/generate).
-![create](img/create-repo.png)
-3. Customize the `<name>` and `<artefactID>` in the `pom.xml` directly in your browser
+2. Create your own product repository by copying our [template](https://github.com/axonivy-market/market-product/generate). 
+
+Please note:  
+- Set the Owner to **axonivy-market**.  
+- The setup guidelines below are for connectors. If your product is a utility, replace `connector` with `utils` in the examples.
+
+![create](https://github.com/user-attachments/assets/72684850-07b9-4adb-af1a-40ddcb99154a)
+
+3. Customize the `<name>` and `<artifactId>` in the `pom.xml` directly in your browser
     1. Click on `pom.xml` and start editing
-    ![edit](img/pom-edit.png)
-    1. Set your product `name` and `artifactId`
-    ![edit](img/pom-name.png)
+    ![edit](https://github.com/user-attachments/assets/ebc3d39f-b260-4487-a99f-5bc7d5ae6731)
+    1. Set your product `groupId`, `name` and `artifactId`
+       * Connectors:
+    ![edit](https://github.com/user-attachments/assets/fd171b12-359d-4662-a386-6b485f61cb2c)
+       * Utilities
+    ![edit](https://github.com/user-attachments/assets/20994d1a-da9c-4303-a178-361d6a2f8e31)
     1. Indicate the platform version that supports your product by settings the `<version>`
     1. Save your changes by committing to master
-    ![edit](img/pom-commit.png)
+    ![edit](https://github.com/user-attachments/assets/3d072505-2c32-4cd7-9ec8-497b399bd6d0)
+
 4. Clone the created repository onto your local disc.
-    ![clone](img/repo-clone.png)
+    ![clone](https://github.com/user-attachments/assets/485b644a-70fb-4b35-bde9-2d17d3f9ca49)
 5. Import your local repository into the Axon Ivy Designer via `Import` -> `Maven` -> `Existing Maven Project`
-    ![import](img/import-maven.png)
+    ![import](https://github.com/user-attachments/assets/f317e8be-f8c2-44f8-a3c5-0c7da2b8b966)
 
 ## Create your product projects
 Use the Axon Ivy Designer to create three distinct projects within the local repository:
@@ -32,28 +42,28 @@ Use the Axon Ivy Designer to create three distinct projects within the local rep
 1. A test project
 
 Create the new project from the previously imported module project.
-![new](img/project-new-child.png)
+![new](https://github.com/user-attachments/assets/ba557ca2-1e68-4c66-8edf-b21a25161e3c)
 
 ### Main Project
 Create the main project that contains the product you want to share. Make sure that the name matches the name you entered in the “pom.xml” in step 3.
-![new-main](img/project-new-wizard.png)
+![new-main](https://github.com/user-attachments/assets/1791dcf8-0f1b-4274-911a-aee22050eb50)
 
 ### Demo Project
 Create a project that demonstrates a valid use-case of your product. After clicking Next in the wizard, set the previously created project as dependency.
-![new-demo](img/project-wizard-new-demo.png)
-![new-dep](img/project-wizard-new-demo-dependent.png)
+![new-demo](https://github.com/user-attachments/assets/1b7a9823-24dd-49ed-bb81-92f404a07186)
+![new-dep](https://github.com/user-attachments/assets/f1d53ab1-79f2-4eb5-8385-ccc84ca9e765)
 
 Go to `pom.xml` and change the version of your product to `${project.version}`. You no longer need
 to maintain the correct version here.
 
 ### Test Project
 Create a test project (created using the `New Ivy Test Project` wizard) that assures the quality of the product.
-![new-test](img/project-new-test.png)
+![new-test](https://github.com/user-attachments/assets/bf61ccf4-81a7-44ba-a8ba-739c4f2928ca)
 
 1. Select the product as project under test and pick testing flavors you would like to use.
-![test-flavour](img/project-new-test-flavour.png)
+![test-flavour](https://github.com/user-attachments/assets/21cb78c8-c98a-4899-a06d-90539592401c)
 1. Change the project name so it ends with `-test`.
-![test-naming](img/project-new-test-naming.png)
+![test-naming](https://github.com/user-attachments/assets/bad388c0-c808-413a-a43a-4f193987b214)
 
 Again go to `pom.xml` and change the version of your product to `${project.version}`- so you no longer need
 to maintain the correct version here.
@@ -80,10 +90,13 @@ this code snippet to the `pom.xml` of your test project.
 ```
 
 ### Streamline versions
-Navigate to “pom.xml” in all 3 created projects and open the deployment editor. Set the same project version as in the main pom.xml module (e.g. “9.2.0-SNAPSHOT”).
+Navigate to “pom.xml” in all 3 created projects and open the deployment editor. Set the same project version as in the main pom.xml module (e.g. “12.0.0-SNAPSHOT”).
 It should match the version of the Axon Ivy platform you will be working with.
 
 ## Push to Remote
 1. Add, commit and push the created project files to Github.com. 
     1. A GitHub Action build will run automatically and verify that the projects can be built and published with Maven.
 1. Now you can start with the [implementation of your product](https://github.com/axonivy-market/market/wiki/c2-Product-Development), its demo use cases and the tests.
+
+> [!NOTE]  
+> If the **CI build** and/or **Dev build** fails after pushing the files, don’t worry! The Octopus team will assist you in resolving the build issues both before and after onboarding your product.
