@@ -89,8 +89,8 @@ Then, update the *properties* and *target* sections in the `pom.xml` file. This 
 <target>
     ...
     <copy todir="${project.build.directory}">
-		<fileset dir="." includes="README*.md" />
-	</copy>
+	<fileset dir="." includes="README*.md" />
+    </copy>
     <loadfile property="variables.yaml" srcFile="${variables.yaml.file}" encoding="UTF-8" failonerror="false" />
     <replace file="${project.build.directory}/README.md" token="@variables.yaml@" value="${variables.yaml}" />
     <replace file="${project.build.directory}/README_DE.md" token="@variables.yaml@" value="${variables.yaml}" />
