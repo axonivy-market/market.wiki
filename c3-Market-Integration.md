@@ -145,6 +145,9 @@ The release build will:
 2) Tag your repository with the current version
 3) Create a new pull request to increment the version to the next development version, which you should then approve and merge.
 
+> [!NOTE]  
+> The [Axon Ivy Market Website](https://market.axonivy.com) updates every hour with the latest changes.
+> After onboarding your product or releasing a new version, please wait until the next hourly update before checking for your changes. If you encounter any issues or notice that changes are not appearing as expected, feel free to reach out to the Octopus team for support.
 
 
 
