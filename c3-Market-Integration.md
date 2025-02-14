@@ -37,7 +37,7 @@ The Demo (`## Demo`) and Setup (`## Setup`) section headers will be shown as sep
 
 **README_DE.md** offers the same content as **README.md** in German, enhance the experience for our German-speaking users. You don’t need to worry about creating the German version — Octopus team is responsible for managing and providing the translation.
 
-However, we warmly welcome contributions! If you'd like to help with the translation, you don’t need to translate the entire file. Translating at least the first chapter (everything up to the `## Demo` section) is a great start.
+However, we warmly welcome contributions! If you'd like to help with the translation, you don’t need to translate the entire file. Translating at least the first chapter (everything up to the `## Demo` section) is a great start, e.g. [Asana Connector](https://github.com/axonivy-market/asana-connector/blob/master/asana-connector-product/README_DE.md)
 
 Guidelines for contributions:
 
