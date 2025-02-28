@@ -13,10 +13,9 @@ The following steps will help you to create your market product.
 2. Create your own product repository by copying our [template](https://github.com/axonivy-market/market-product/generate). 
 
 Please note:  
-- Set the Owner to **axonivy-market**.  
 - The setup guidelines below are for connectors. If your product is a utility, replace `connector` with `utils` in the examples.
 
-![create](https://github.com/user-attachments/assets/72684850-07b9-4adb-af1a-40ddcb99154a)
+![create](https://github.com/user-attachments/assets/aa454529-7b10-4470-b65f-cfc4ea1c8cf3)
 
 3. Customize the `<name>` and `<artifactId>` in the `pom.xml` directly in your browser
     1. Click on `pom.xml` and start editing
@@ -88,6 +87,10 @@ this code snippet to the `pom.xml` of your test project.
   ...
 </build>
 ```
+### Product Folder
+One important note: Please make sure to replace **MY-PRODUCT-NAME-product** with the actual name of your product. This is crucial because keeping the placeholder name **MY-PRODUCT-NAME-product** can cause build failures during deployment. For example, **slack-connector-product** for connector and **db-utils-product** for utils.
+
+Failing to update the product name could result in build issues, preventing successful deployment and publication. So, before proceeding, double-check that your product name from three projects mentioned above and product folder follows the correct format and are consistent.
 
 ### Streamline versions
 Navigate to “pom.xml” in all 3 created projects and open the deployment editor. Set the same project version as in the main pom.xml module (e.g. “12.0.0-SNAPSHOT”).

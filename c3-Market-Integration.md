@@ -128,8 +128,9 @@ You can test the installation in your local designer:
 
 ## Publish 
 
-If you have made it to this point, you have already built your first market product. 
-Please do not keep it private but create an [onboard-to-market](https://github.com/axonivy-market/market/issues/new/choose) issue so that we can publish your product on the official [Axon Ivy Market Homepage](https://market.axonivy.com)
+If you have made it to this point, congratulations! You have successfully built your first market-ready product.
+
+Now, to ensure that your product reaches the intended audience, please do not keep it private. Instead, create an [onboard-to-market](https://github.com/axonivy-market/market/issues/new/choose) issue, and the Octopus team will take responsibility for reviewing your product, addressing any potential issues, and ensuring it meets the necessary requirements. Once the review process is complete, the team will handle the publishing on the official [Axon Ivy Market Homepage](https://market.axonivy.com), making it available to users.
 
 ## Create a release & Celebrate
 
