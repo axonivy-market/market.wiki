@@ -2,7 +2,7 @@
 
 Anything that can be coded and wrapped in an Ivy project can be offered as market product. To distribute it in a safe and effective way, the product must be provided to be usable in a Maven-compatible workspace. The code, its build infrastructure and the target repository are made available (free of charge) on Github.
 
-A good example of how a market product needs to be set up is the [Adobe Acrobat Sign Connector](https://github.com/axonivy-market/adobe-acrobat-sign-connector) connector for connectors and [DB Utils](https://github.com/axonivy-market/db-utils) for utilities. You can refer to this connector/utility if you're unsure about implementing your product.
+A good example of how a market product needs to be set up is the [Adobe Acrobat Sign Connector](https://github.com/axonivy-market/adobe-acrobat-sign-connector) for connectors and [DB Utils](https://github.com/axonivy-market/db-utils) for utilities. You can refer to this connector/utility if you're unsure about implementing your product.
 
 **ℹ️ Info**: For connectors use native REST API. Only use SDK if it provides more features or is a lot easier to implement and is less than 50 MB
 
