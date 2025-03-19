@@ -28,10 +28,12 @@ Please note:
     1. Indicate the platform version that supports your product by settings the `<version>`
     1. Save your changes by committing to master
     ![edit](https://github.com/user-attachments/assets/3d072505-2c32-4cd7-9ec8-497b399bd6d0)
+4. Configure the GitHub workflow permissions to "Read and Write" to enable additional capabilities, such as uploading test reports in CI built, generating release draft for new PR in release-drafter, ensuring a smooth build process and preventing failures.
+![image](https://github.com/user-attachments/assets/a7bc4dc3-281b-4e47-ab06-01f45804408e)
 
-4. Clone the created repository onto your local disc.
+5. Clone the created repository onto your local disc.
     ![clone](https://github.com/user-attachments/assets/485b644a-70fb-4b35-bde9-2d17d3f9ca49)
-5. Import your local repository into the Axon Ivy Designer via `Import` -> `Maven` -> `Existing Maven Project`
+6. Import your local repository into the Axon Ivy Designer via `Import` -> `Maven` -> `Existing Maven Project`
     ![import](https://github.com/user-attachments/assets/f317e8be-f8c2-44f8-a3c5-0c7da2b8b966)
 
 ## Create your product projects
@@ -63,6 +65,8 @@ Create a test project (created using the `New Ivy Test Project` wizard) that ass
 ![test-flavour](https://github.com/user-attachments/assets/21cb78c8-c98a-4899-a06d-90539592401c)
 1. Change the project name so it ends with `-test`.
 ![test-naming](https://github.com/user-attachments/assets/bad388c0-c808-413a-a43a-4f193987b214)
+1. After creating the test project, a sample test file will be generated in the src_test folder. Review and modify or remove it as needed to prevent potential CI/CD build failures.
+![test-sample](https://github.com/user-attachments/assets/c2ecbf9b-7e2b-4241-a5f0-0969cdde1e97)
 
 Again go to `pom.xml` and change the version of your product to `${project.version}`- so you no longer need
 to maintain the correct version here.
