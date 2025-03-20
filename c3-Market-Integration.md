@@ -121,7 +121,7 @@ You can test the installation in your local designer:
 - In the Designer: use the `CTRL+ALT+I` key-combo to start the product installation from a custom source. Please note that this key-combo only functions if the Designer workspace already contains projects.
 - Provide the path to your `product.json` in URI compatible format (e.g.
  `file:/home/myuser/dev/market/market/connector/slack-connector/slack-connector-product/product.json` or `file:/home/myuser/dev/market/market/util/db-utils/db-utils-product/product.json`) and proceed to the installation process by pressing `OK`.
-- Modify `${version}` directly in the `json` input area of the installation dialog: replace all `${version}` occurrences with your locally available version (e.g. `12.0.0-SNAPSHOT`).
+- Modify `${version}` in the `product.json`: expand the input of `json` from the installation dialog and replace all `${version}` occurrences with your locally available version (e.g. `12.0.0-SNAPSHOT`).
 
 ![modify-json](https://github.com/user-attachments/assets/1fb05ab5-a0c8-4ce8-be3d-ac24f8cfb7ca)
 
