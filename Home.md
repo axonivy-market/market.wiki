@@ -2,10 +2,47 @@
 
 ![Axon Ivy Banner - Mountain in Summer](https://github.com/axonivy-market/market/blob/master/.github/mountain_banner_summer.png)
 
-You want to share your new product in the Axon Ivy Market? This might be a new connector, a demo of a particularly smart Axon Ivy solution or any other piece of software in the context of Axon Ivy that you would like to share with the community. Anything that can be coded and wrapped in an Ivy project can be offered as market product.
+Do you want to share your new product in the Axon Ivy Market?  
+Whether it's a connector, a demo of a smart Axon Ivy solution, or any other kind of software built with Axon Ivy — if it can be coded and wrapped in an Ivy project, it can become a market product!
 
-Then this guide is for you. It covers the most important steps required to develop and publish your own market product.
+This guide is for you.  
+It outlines the key steps needed to develop and publish your own market product and make it available to the community.
 
-1. [Project-Setup](c1-Project-Setup)
-1. [Product-Development](c2-Product-Development)
-1. [Market-Integration](c3-Market-Integration)
+### 🚀 Guide Overview
+
+1. [Project Setup](c1-Project-Setup)  
+2. [Product Development](c2-Product-Development)  
+3. [Market Integration](c3-Market-Integration) – This includes everything needed for adding new connectors.
+
+---
+
+## Roles and Responsibilities in the Marketplace Project
+
+To ensure clear collaboration in the open-source Marketplace project, we define two key roles:
+
+### 🧭 OWNER (PO Marketplace)
+The OWNER is responsible for:
+- strategic direction of the project  
+- managing the organization (e.g., roles and permissions)  
+- defining processes and quality standards  
+- setting priorities and coordinating with CODEOWNERS  
+
+### 🛠️ CODEOWNER
+CODEOWNERS are responsible for specific parts of the repository. Their responsibilities include:
+- reviewing code changes within their assigned areas  
+- ensuring compliance with coding standards  
+- technical ownership of their components  
+- providing feedback and support to contributors  
+
+Pull Requests that affect CODEOWNED files require explicit review and approval from the respective CODEOWNER.
+
+> 💡 You can find the `CODEOWNERS` file in the `.github` folder of this repository. It defines which users are responsible for which parts of the codebase.
+
+### 🔄 Contributing to existing repositories the Marketplace
+All contributions to existing Marketplace projects must be made via **forks** and **pull requests**.  
+Direct write access to the `main` branch is restricted. This ensures that every change is reviewed and documented properly.
+
+Please follow the contribution guidelines when submitting a PR and reach out to the OWNER or the relevant CODEOWNER if you have questions.
+
+
+
