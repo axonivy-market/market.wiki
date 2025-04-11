@@ -2,10 +2,11 @@
 
 ![Axon Ivy Banner - Mountain in Summer](https://github.com/axonivy-market/market/blob/master/.github/mountain_banner_summer.png)
 
-Do you want to share your new product in the Axon Ivy Market?  
-Whether it's a connector, a demo of a smart Axon Ivy solution, or any other kind of software built with Axon Ivy — if it can be coded and wrapped in an Ivy project, it can become a market product!
+## 🔄 Contributing new content to the Marketplace
 
-This guide is for you.  
+Do you want to share your new product in the Axon Ivy Market?  
+Whether it's a connector, a demo of a smart Axon Ivy solution, or any other kind of software built with Axon Ivy — if it can be coded and wrapped in an Ivy project, it can become a market product! Then the following guide is for you.  
+
 It outlines the key steps needed to develop and publish your own market product and make it available to the community.
 
 ### 🚀 Guide Overview
@@ -14,7 +15,13 @@ It outlines the key steps needed to develop and publish your own market product 
 2. [Product Development](c2-Product-Development)  
 3. [Market Integration](c3-Market-Integration) – This includes everything needed for adding new connectors.
 
----
+### 🔄 Contributing to existing repositories the Marketplace
+
+All contributions to existing Marketplace projects must be made via **forks** and **pull requests**.  
+Direct write access to the `main` branch is restricted. This ensures that every change is reviewed and documented properly.
+
+Please follow the contribution guidelines when submitting a PR and reach out to the OWNER or the relevant CODEOWNER if you have questions.
+
 
 ## Roles and Responsibilities in the Marketplace Project
 
@@ -38,11 +45,6 @@ Pull Requests that affect CODEOWNED files require explicit review and approval f
 
 > 💡 You can find the `CODEOWNERS` file in the `.github` folder of each repository. It defines which user(-group) is responsible for the codebase of the repository.
 
-### 🔄 Contributing to existing repositories the Marketplace
-All contributions to existing Marketplace projects must be made via **forks** and **pull requests**.  
-Direct write access to the `main` branch is restricted. This ensures that every change is reviewed and documented properly.
-
-Please follow the contribution guidelines when submitting a PR and reach out to the OWNER or the relevant CODEOWNER if you have questions.
 
 
 
