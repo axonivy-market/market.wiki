@@ -36,7 +36,7 @@ CODEOWNERS are responsible for specific parts of the repository. Their responsib
 
 Pull Requests that affect CODEOWNED files require explicit review and approval from the respective CODEOWNER.
 
-> 💡 You can find the `CODEOWNERS` file in the `.github` folder of this repository. It defines which users are responsible for which parts of the codebase.
+> 💡 You can find the `CODEOWNERS` file in the `.github` folder of each repository. It defines which user(-group) is responsible for the codebase of the repository.
 
 ### 🔄 Contributing to existing repositories the Marketplace
 All contributions to existing Marketplace projects must be made via **forks** and **pull requests**.  
