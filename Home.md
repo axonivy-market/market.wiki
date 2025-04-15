@@ -20,7 +20,7 @@ It outlines the key steps needed to develop and publish your own market product 
 All contributions to existing Marketplace projects must be made via **forks** and **pull requests**.  
 Direct write access to the `main` branch is restricted. This ensures that every change is reviewed and documented properly.
 
-Please follow the contribution guidelines when submitting a PR and reach out to the OWNER or the relevant CODEOWNER if you have questions.
+Please follow the contribution guidelines when submitting a PR. If you have any questions, reach out to the relevant CODEOWNER (check the .github folder to find out who this is).
 
 
 ## Roles and Responsibilities in the Marketplace Project
