@@ -14,7 +14,7 @@ Then the following guide is for you. It outlines the key steps needed to develop
 
 1. [Project Setup](c1-Project-Setup)  
 2. [Product Development](c2-Product-Development)  
-3. [Market Integration](c3-Market-Integration) – This includes everything needed for adding new connectors.
+3. [Market Integration](c3-Market-Integration)
 
 ### 🔄 Contributing to existing repositories the Marketplace
 
