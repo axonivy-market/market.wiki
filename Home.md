@@ -16,9 +16,9 @@ Then the following guide is for you. It outlines the key steps needed to develop
 2. [Product Development](c2-Product-Development)  
 3. [Market Integration](c3-Market-Integration)
 
-### 🔄 Contributing to existing repositories the Marketplace
+## 🔄 Contributing to existing repositories the Marketplace
 
-All contributions to existing Marketplace projects must be made via **forks** and **pull requests**.  
+All contributions to existing Marketplace artefacts must be made via **forks** and **pull requests**.  
 Direct write access to the `main` branch is restricted. This ensures that every change is reviewed and documented properly.
 
 Please follow the contribution guidelines when submitting a PR. If you have any questions, reach out to the relevant CODEOWNER (check the .github folder to find out who this is).
