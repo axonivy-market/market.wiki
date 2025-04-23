@@ -31,9 +31,12 @@ Please note:
 4. Configure the GitHub workflow permissions to "Read and Write" to enable additional capabilities, such as uploading test reports in CI built, generating release draft for new PR in release-drafter, ensuring a smooth build process and preventing failures.
 ![image](https://github.com/user-attachments/assets/a7bc4dc3-281b-4e47-ab06-01f45804408e)
 
-5. Clone the created repository onto your local disc.
+5. Either you can take on the role of CODEOWNER with full responsibilities for maintaining and reviewing the repository, or Team Octopus can assume that role by default.
+![config](https://github.com/user-attachments/assets/154a0cfa-27bc-414c-a19e-1781663abd52)
+
+6. Clone the created repository onto your local disc.
     ![clone](https://github.com/user-attachments/assets/485b644a-70fb-4b35-bde9-2d17d3f9ca49)
-6. Import your local repository into the Axon Ivy Designer via `Import` -> `Maven` -> `Existing Maven Project`
+7. Import your local repository into the Axon Ivy Designer via `Import` -> `Maven` -> `Existing Maven Project`
     ![import](https://github.com/user-attachments/assets/f317e8be-f8c2-44f8-a3c5-0c7da2b8b966)
 
 ## Create your product projects
