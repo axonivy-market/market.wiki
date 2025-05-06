@@ -33,14 +33,17 @@ The OWNER is responsible for:
 - strategic direction of the project  
 - managing the organization (e.g., roles and permissions)  
 - defining processes and quality standards  
-- setting priorities and coordinating with CODEOWNERS  
+- setting priorities and coordinating with CODEOWNERS
+- getting feedback from stakeholders  
+- facilitating community contributions and engagement
 
 ### 🛠️ CODEOWNER
 CODEOWNERS are responsible for specific parts of the repository. Their responsibilities include:
 - reviewing code changes within their assigned areas  
 - ensuring compliance with coding standards  
-- technical ownership of their components  
-- providing feedback and support to contributors  
+- code maintenance (e.g., release updates for their components)  
+- handling incidents 
+- implementing change requests 
 
 Pull Requests that affect CODEOWNED files require explicit review and approval from the respective CODEOWNER.
 
