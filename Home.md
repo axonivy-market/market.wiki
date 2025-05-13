@@ -26,7 +26,26 @@ Please follow the contribution guidelines when submitting a PR. If you have any 
 
 ## Roles and Responsibilities in the Marketplace Project
 
-To ensure clear collaboration in the open-source Marketplace project, we define two key roles:
+To ensure clear collaboration in the open-source Marketplace project, we define the following key roles:
+
+### 🙌 CONTRIBUTOR  
+
+Contributors benefit in several ways when participating in the community. They gain visibility and recognition, get early access and deeper insights into the platform, and can help shape the direction of the project. They also receive valuable feedback from experienced developers and strengthen their portfolio with real-world contributions.
+
+CONTRIBUTORS can support the project in various ways, such as:  
+- fixing bugs and improving existing features  
+- adding new functionality  
+- writing or enhancing documentation  
+- developing new Market Extensions  
+- sharing feedback and ideas through discussions or issues  
+
+### 🛠️ CODEOWNER
+CODEOWNERS are responsible for specific parts of the repository. Their responsibilities include:
+- reviewing code changes within their assigned areas  
+- ensuring compliance with coding standards  
+- code maintenance (e.g., release updates for their components)  
+- handling incidents 
+- implementing change requests 
 
 ### 🧭 OWNER (PO Marketplace)
 The OWNER is responsible for:
@@ -37,13 +56,7 @@ The OWNER is responsible for:
 - getting feedback from stakeholders  
 - facilitating community contributions and engagement
 
-### 🛠️ CODEOWNER
-CODEOWNERS are responsible for specific parts of the repository. Their responsibilities include:
-- reviewing code changes within their assigned areas  
-- ensuring compliance with coding standards  
-- code maintenance (e.g., release updates for their components)  
-- handling incidents 
-- implementing change requests 
+
 
 Pull Requests that affect CODEOWNED files require explicit review and approval from the respective CODEOWNER.
 
