@@ -14,7 +14,9 @@ The **README.md** is a markdown-formatted text file designed to promote, highlig
 
 #### Visuals Leverage
 
-Enhance README files with visuals like screenshots or GIFs. Just add these images to the product directory (e.g. under ``doc/img/my-screen.png``) and incorporate them into your **README.md** with a relative link ```![My Fancy Feature](doc/img/my-screen.png)```.
+Enhance README files with visuals like screenshots or GIFs. Just add these images to the product directory (e.g. under ``images/my-screen.png``) and incorporate them into your **README.md** with a relative link ```![My Fancy Feature](images/my-screen.png)```.
+
+![image-folder](https://github.com/user-attachments/assets/4b2b73fe-450a-4464-948d-6cbf6fd33f34)
 
 Use alerts to make crucial information stand out. These visually distinctive blocks improve readability and highlight important details:
 
