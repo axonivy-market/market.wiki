@@ -14,7 +14,7 @@
 
 # Test results
 * Results of the Java API tests. These include unit tests as well as Selenium-based tests that validate UI interactions within processes.
-<img width="1263" height="623" alt="image" src="https://github.com/user-attachments/assets/5471a125-95d7-4895-8556-2da775874b04" />
+<img width="756" height="663" alt="image" src="https://github.com/user-attachments/assets/f4d16f1a-c28f-4b40-a2c9-fc47157ac486" />
 
 
 # Differences between mock and real tests
