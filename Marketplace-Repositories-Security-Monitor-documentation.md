@@ -1,5 +1,4 @@
-
-<img width="1259" height="727" alt="image" src="https://github.com/user-attachments/assets/d0b2291b-8521-4680-be72-c5d054c36133" />
+<img width="1229" height="561" alt="image" src="https://github.com/user-attachments/assets/aea1e15e-a30f-4142-9158-7ba820b82d80" />
 
 # What is being monitored
 * The status of the DEV and CI builds
