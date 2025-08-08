@@ -1,3 +1,7 @@
+The GitHub Repository Monitor provides a comprehensive overview of the build and test status for Axonivy connectors. It keeps developers informed of any build or test failures and ensures timely awareness. The data is refreshed automatically every hour.
+
+You can access the page using the following link: https://market.axonivy.com/monitoring
+
 <img width="755" height="724" alt="image" src="https://github.com/user-attachments/assets/392001c4-8186-4ea4-9a98-eb9e7be0bfda" />
 
 # What is being monitored
