@@ -12,10 +12,6 @@
 * You can click on the badge of either CI-Build or DEV-Build to view the corresponding test results.
 <img width="398" height="445" alt="image" src="https://github.com/user-attachments/assets/27dff5d8-455f-4288-8845-57b78aa14c70" />
 
-# Differences between mock and real tests
-* **Mock Tests:** Use predefined mock responses for all test scenarios.
-* **Real Tests:** Make actual calls to third-party APIs using real credentials, receiving real response objects.
-
 # Numbers meaning
 * **Passed:** total number of successful tests.
 * **Failed:** total number of failed tests.
@@ -26,3 +22,7 @@
 # Test results
 * Results of the Java API tests. These include unit tests as well as Selenium-based tests that validate UI interactions within processes.
 <img width="756" height="663" alt="image" src="https://github.com/user-attachments/assets/f4d16f1a-c28f-4b40-a2c9-fc47157ac486" />
+
+# Differences between mock and real tests
+* **Mock Tests:** Use predefined mock responses for all test scenarios.
+* **Real Tests:** Make actual calls to third-party APIs using real credentials, receiving real response objects.
