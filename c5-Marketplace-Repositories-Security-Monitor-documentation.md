@@ -1,4 +1,4 @@
-The GitHub Repository Monitor provides a comprehensive overview of the build and test status for Axonivy connectors. It keeps developers informed of any build or test failures and ensures timely awareness. The data is refreshed automatically every hour.
+The **GitHub Repository Monitor** provides a comprehensive overview of the build and test status for Axonivy connectors. It keeps developers informed of any build or test failures and ensures timely awareness. The data is refreshed automatically every hour.
 
 You can access the page using the following link: https://market.axonivy.com/monitoring
 
@@ -24,9 +24,9 @@ You can access the page using the following link: https://market.axonivy.com/mon
 <img width="399" height="445" alt="image" src="https://github.com/user-attachments/assets/69506206-2ae7-485f-b35a-ce5adcaef38e" />
 
 # Test results
-* Results of the Java API tests. These include unit tests as well as Selenium-based tests that validate UI interactions within processes.
+* Results of the Java API tests of selected connector's workflows. These include unit tests as well as Selenium-based tests that validate UI interactions within processes.
 <img width="756" height="663" alt="image" src="https://github.com/user-attachments/assets/f4d16f1a-c28f-4b40-a2c9-fc47157ac486" />
 
 # Differences between mock and real tests
 * **Mock Tests:** Use predefined mock responses for all test scenarios.
-* **Real Tests:** Make actual calls to third-party APIs using real credentials, receiving real response objects.
+* **Real Tests:** Make actual calls to third-party APIs using real credentials, receiving real response objects. These tests are to check if the third-party APIs are still available or not.
