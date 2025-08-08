@@ -4,13 +4,13 @@
 * The status of the DEV and CI builds
 * The status of unit tests
 
-# Details of Each Build
-* You can click on the badge of either CI-Build or DEV-Build to view the corresponding test results.
-<img width="398" height="445" alt="image" src="https://github.com/user-attachments/assets/27dff5d8-455f-4288-8845-57b78aa14c70" />
-
 # Differences between the builds
 * **DEV Build:** Validates whether the connector is compatible with the latest Ivy API (nightly build).
 * **CI Build:** Uses a fixed Ivy version to verify that the connector works with the official release.
+
+# Details of Each Build
+* You can click on the badge of either CI-Build or DEV-Build to view the corresponding test results.
+<img width="398" height="445" alt="image" src="https://github.com/user-attachments/assets/27dff5d8-455f-4288-8845-57b78aa14c70" />
 
 # Test results
 * Results of the Java API tests. These include unit tests as well as Selenium-based tests that validate UI interactions within processes.
