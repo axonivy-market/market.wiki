@@ -17,10 +17,6 @@ You can access the page using the following link: https://market.axonivy.com/mon
 * You can click on the badge of either CI-Build or DEV-Build to view the corresponding test results.
 <img width="398" height="445" alt="image" src="https://github.com/user-attachments/assets/27dff5d8-455f-4288-8845-57b78aa14c70" />
 
-# Details of Each Build
-* You can click on the badge of either CI-Build or DEV-Build to view the corresponding test results.
-<img width="398" height="445" alt="image" src="https://github.com/user-attachments/assets/27dff5d8-455f-4288-8845-57b78aa14c70" />
-
 # Numbers meaning
 * **Passed:** total number of successful tests.
 * **Failed:** total number of failed tests.
