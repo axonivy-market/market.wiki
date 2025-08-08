@@ -27,8 +27,6 @@ You can access the page using the following link: https://market.axonivy.com/mon
 
 # Test results
 * Results of the Java API tests of selected connector's workflows. These include unit tests as well as Selenium-based tests that validate UI interactions within processes.
-<img width="756" height="663" alt="image" src="https://github.com/user-attachments/assets/f4d16f1a-c28f-4b40-a2c9-fc47157ac486" />
-
-# Differences between mock and real tests
 * **Mock Tests:** Use predefined mock responses for all test scenarios.
 * **Real Tests:** Make actual calls to third-party APIs using real credentials, receiving real response objects. These tests are to check if the third-party APIs are still available or not.
+<img width="756" height="663" alt="image" src="https://github.com/user-attachments/assets/f4d16f1a-c28f-4b40-a2c9-fc47157ac486" />
