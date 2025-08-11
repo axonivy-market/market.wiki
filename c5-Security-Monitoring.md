@@ -4,10 +4,10 @@ The **GitHub Repository Monitor** provides a comprehensive overview of the build
 
 You can access the page using the following link: https://market.axonivy.com/monitoring
 
-<img width="755" height="724" alt="image" src="https://github.com/user-attachments/assets/392001c4-8186-4ea4-9a98-eb9e7be0bfda" />
+<img width="976" height="716" alt="image" src="https://github.com/user-attachments/assets/185b855c-e693-4dd1-882b-39e41314c260" />
 
 # What is being monitored
-* The status of the DEV and CI builds
+* The status of the DEV / CI / E2E builds
 * The status of unit tests
 * **Focused Market Extensions:** receive daily attention based on the market monitor.
 * **Standard Market Extensions:** maintained on demand or upon request.
@@ -15,19 +15,16 @@ You can access the page using the following link: https://market.axonivy.com/mon
 # Differences between the builds
 * **DEV Build:** Validates whether the connector is compatible with the latest Ivy API (nightly build).
 * **CI Build:** Uses a fixed Ivy version to verify that the connector works with the official release.
+* **E2E Build:** Validates our code works with the real API and confirms the endpoint is active and correct.
 ## Details of Each Build
 * You can click on the badge of either CI-Build or DEV-Build to view the corresponding test results.
-<img width="398" height="445" alt="image" src="https://github.com/user-attachments/assets/27dff5d8-455f-4288-8845-57b78aa14c70" />
+<img width="459" height="310" alt="image" src="https://github.com/user-attachments/assets/8a24099e-3ead-424c-b728-6535d6214dad" />
 
 # Numbers meaning
 * **Passed:** total number of successful tests.
 * **Failed:** total number of failed tests.
-* **Mock:** number of mock tests, split in 2 columns: passed (✅) and failed (❌)
-* **Real:** number of real tests, split in 2 columns: passed (✅) and failed (❌)
-<img width="399" height="445" alt="image" src="https://github.com/user-attachments/assets/69506206-2ae7-485f-b35a-ce5adcaef38e" />
+<img width="462" height="306" alt="image" src="https://github.com/user-attachments/assets/c3c822bf-7a98-4f0f-8e97-85cdc5fb2880" />
 
 # Test results
 * Results of the Java API tests of selected connector's workflows. These include unit tests as well as Selenium-based tests that validate UI interactions within processes.
-* **Mock Tests:** Use predefined mock responses for all test scenarios.
-* **Real Tests:** Make actual calls to third-party APIs using real credentials, receiving real response objects. These tests are to check if the third-party APIs are still available or not.
-<img width="756" height="663" alt="image" src="https://github.com/user-attachments/assets/f4d16f1a-c28f-4b40-a2c9-fc47157ac486" />
+<img width="998" height="837" alt="image" src="https://github.com/user-attachments/assets/b2aaa2ee-ac64-4e65-98ac-78bb7512972b" />
