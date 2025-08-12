@@ -27,17 +27,18 @@ Storing secrets directly in source-controlled files such as `variables.yaml`, co
 
 Secrets must never be hardcoded or committed to GitHub. Instead, use secure handling practices as described below:
 
-1. Use `app.yaml` in the designer folder for local development
+1. Use `app.yaml` in the designer folder for local development  
 When testing locally in Axon Ivy Designer, place your secrets in **[engineDir]/configuration/reference/app.yaml** (which is ignored by Git) so they are available for your local environment without being committed. For details, see [app.yaml File Reference](https://developer.axonivy.com/doc/13.2/engine-guide/configuration/files/app-yaml.html).
 
-2. Ignore secrets in Git
+2. Ignore secrets in Git  
 Update `.gitignore` to exclude any files that contain secret (`app.yaml`, `.env`, private keys, certificates, etc.) to prevent accidental commits.
 
-3. Provide example files for others
-Create a safe template such as app.example.yaml or .env.example with placeholder values so other developers know the expected variable names without exposing actual secrets.
+3. Provide example files for others  
+Create a safe template such as `app.example.yaml` or `.env.example` with placeholder values so other developers know the expected variable names without exposing actual secrets.
 
-4. For CI/CD and production
+4. For CI/CD and production  
 Store secrets securely in your deployment environment (e.g., GitHub Actions secrets, AWS Secrets Manager, Azure Key Vault) and inject them at build or runtime.
+
 
 > [!IMPORTANT]  
 > Once a secret is committed, it should be treated as compromised and replaced immediately. See [ways to remove secrets in commits](https://1ivy.atlassian.net/wiki/spaces/MARP/pages/822149130/How+to+setup+a+security+scan+and+remove+secrets+in+commits).
