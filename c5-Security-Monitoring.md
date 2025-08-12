@@ -17,7 +17,7 @@ You can access the page using the following link: https://market.axonivy.com/mon
 * **CI Build:** Uses a fixed Ivy version to verify that the connector works with the official release.
 * **E2E Build:** Validates our code works with the real API and confirms the endpoint is active and correct.
 ## Details of Each Build
-* You can click on the badge of either CI-Build or DEV-Build to view the corresponding test results.
+* You can click on the badge of either CI-Build/ DEV-Build/ E2E-Build to view the corresponding test results.
 <img width="459" height="310" alt="image" src="https://github.com/user-attachments/assets/8a24099e-3ead-424c-b728-6535d6214dad" />
 
 # Numbers meaning
