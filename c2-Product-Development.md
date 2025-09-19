@@ -61,80 +61,8 @@ The products offered on the Axon Ivy Market are subjected to thorough quality co
 
 Furthermore, you don't have to put any extra effort into setting up build jobs for your tests. A Maven build is executed every time you push to your product repository, thanks to the GitHub action infrastructure you inherited from the market-product template repository.
 
-# End2End Testing
-Our End-to-End Testing feature ensures that critical services remain accessible and responsive. It not only tests internal logic but also focuses on verifying that the URLs and APIs used by the system are still alive and functioning correctly.
+Add, commit and push the created project files to Github.com. 
+    1. A GitHub Action build will run automatically and verify that the projects can be built and published with Maven.
 
-
-
-In the pom file of ${projectname}-test, we should add a dependency that is used for setting up E2E tests.
-
-    <dependency>
-      <groupId>com.axonivy.utils.e2etest</groupId>
-      <artifactId>e2e-test-utils</artifactId>
-      <version>[1.0.0,)</version>
-    </dependency>
-If your project cannot pull/install this library, please make sure that your repository has been declared.
-
-    <repository>
-        <id>maven.axonivy.com</id>
-        <url>https://maven.axonivy.com</url>
-    </repository>
-
-Add parameters in the pom file according to that what you declared in the file variable. You must declare it in systemPropertyVariables tag
-* in the example below, there are two fields in the variable file. That is username, and authKey
-* `<testEnvironment>${testEnvironment}</testEnvironment>` is always mandatory -> This is an environment variable used to make a decision on whether to run a real test or not.
-* You can copy the exact statelessTestsetReporter from the pom file. (just need to modify for systemPropertyVariables)
-
-      <plugin>
-        <artifactId>maven-surefire-plugin</artifactId>
-        <configuration>
-          <systemPropertyVariables>
-            <username>${skribble.username}</username>
-            <authKey>${skribble.authKey}</authKey>
-            <testEnvironment>${testEnvironment}</testEnvironment>
-          </systemPropertyVariables>
-          <statelessTestsetReporter
-            implementation="org.apache.maven.plugin.surefire.extensions.junit5.JUnit5Xml30StatelessReporter">
-            <disable>false</disable>
-            <usePhrasedFileName>false</usePhrasedFileName>
-            <usePhrasedTestSuiteClassName>true</usePhrasedTestSuiteClassName>
-            <usePhrasedTestCaseClassName>true</usePhrasedTestCaseClassName>
-            <usePhrasedTestCaseMethodName>true</usePhrasedTestCaseMethodName>
-          </statelessTestsetReporter>
-        </configuration>
-      </plugin>
-
-Create a file .github/workflows/e2e.yml and declare the maven command line to pass the parameters, you can see example via link: [Skribble e2e file](https://github.com/axonivy-market/skribble-connector/blob/master/.github/workflows/e2e.yml)
-
-<img width="896" height="490" alt="image" src="https://github.com/user-attachments/assets/a237445c-0b1f-48d3-8f55-fbb1a7c79900" />
-
-Then add secret variable in the setting of repository
-
-<img width="1179" height="532" alt="image" src="https://github.com/user-attachments/assets/cbadcb40-d7c7-47b8-8565-c87e822f927a" />
-
-In the test **JAVA** file , please add 2 runnable methods, one for configuring the real environment and one for setting up the mock environment. You can modify them to accept any arguments you want, just ensure that your methods will return a Runnable instance.
-
-Example:
-
-<img width="646" height="349" alt="image" src="https://github.com/user-attachments/assets/8dc1fd9b-02f5-49e7-8698-56cc3ad083a0" />
-
-After that in the test classes , add the annotation@ExtendWith(MultiEnvironmentContextProvider.class) on the top of class name
-
-<img width="568" height="141" alt="image" src="https://github.com/user-attachments/assets/63b6a7c6-1530-453c-953a-1d14d13e7550" />
-
-Last step, in the method that has `@beforeEach` annotation. You have to call the method `determineConfigForContext` from `E2ETestUtils`.
-
-This methods need 3 arguments:
-* Context Name: a string name that determine Real or Mock Environment
-* Runnable for REAL environment
-* Runnable for MOCK setting up
-
-<img width="834" height="92" alt="image" src="https://github.com/user-attachments/assets/c8163b1a-d219-4b6f-9c03-8a9323608ef2" />
-
-To determine which environment we are running in the test. You can simply write the code that [**OPTIONAL**]
-
-<img width="971" height="217" alt="image" src="https://github.com/user-attachments/assets/4916b6d0-959a-4be3-990b-d35bd7ae963e" />
-
-In the designer if you want to run a test in REAL ENVIRONMENT → simply set argument `-DtestEnvironment=E2E`
-
-<img width="932" height="800" alt="image" src="https://github.com/user-attachments/assets/e2e70987-ce11-46d9-a7b1-f88c20a6dc78" />
+> [!NOTE]  
+> If the **CI build** and/or **Dev build** fails after pushing the files, don’t worry! The Octopus team will assist you in resolving the build issues both before and after onboarding your product.

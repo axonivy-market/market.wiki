@@ -1,10 +1,10 @@
 # Product
 
-The following describes how your self-developed product can be added to the official Axon Ivy Market.
+The following describes how to add your self-developed product to the official Axon Ivy Market.
 
 ## Initiate
 
-To publish your product in the Axon Ivy Market, you need another Maven artifact, the *product artifact*. The product artifact contains the product files. You will find these in the folder [MY-PRODUCT-NAME-product](https://github.com/axonivy-market/market-product/tree/master/MY-PRODUCT-NAME-product). Replace the variable `MY-PRODUCT-NAME` in all files (`README.md`, `README_DE.md`, `product.json`, `pom.xml`) and also in the name of the folder. 
+To publish your product in the Axon Ivy Market, you must have an additional Maven artifact called the *product artifact*. The product artifact (a folder with the suffix *product*) contains all required product files, such as `README.md`, `README_DE.md`, `product.json`, `pom.xml`.
 
 ## Product Files
 
@@ -62,15 +62,13 @@ How to use this tool:
 
 
 - Access to Release Preview Tools via this link: [Release Preview Tool](https://market.axonivy.com/release-preview)
-![preview-page](https://github.com/user-attachments/assets/36b4f5be-acfb-420a-af4a-ba8a627dfa0d)
+![release-preview](img/release-preview.png)
 
-
-- Upload product artifact in ZIP format (e.g. open-weather-connector-product.zip) which is the output of maven build.
+- Upload product artifact in ZIP format (e.g. open-weather-connector-product.zip) which is the output of maven build. The page allows to drag&drop or click to select a zip file.
 ![upload](https://github.com/user-attachments/assets/e6e82f58-0ddd-4d6d-83fb-c0f088dbe0d6)
 
 - The page will render exactly what our product details look like after onboarding it to the market.
-![preview-result](https://github.com/user-attachments/assets/b2be06c6-4f2c-482c-8bab-d51b6e6faec0)
-
+![release-preview-open-weather](img/release-preview-open-weather.png)
 
 ### Variables Configuration
 To guide users on configuring dynamic variables for your product, you can reference the `config/variables.yaml` file by mentioning it in README files. This helps those who download your product understand where to set up runtime configurations.
@@ -104,16 +102,15 @@ Then, update the *properties* and *target* sections in the `pom.xml` file. This 
 The **product.json** describes the installation of your product to an Axon Ivy Designer. 
 It will be processed, when a user clicks on the 
 `Install` button in the [Axon Ivy Market Website](https://market.axonivy.com) interface.
-The `product.json` must be written in JSON format. We suggest utilizing an editor like VS Code for this task.
+
+![product-json](img/product-json-file.png)
 
 #### How to adapt
 
-The default `product.json` from the template outlines all valid installer scenarios. You must customize it as follows:
+After running the initialization script, the default `product.json` is populated all valid installer scenarios. Make sure to:
 
-- Pick the installer you want to use, and modify the `groupId`(s) (MY-GROUP-ID) and the `artifactId`(s) (MY-PRODUCT-NAME) to match your product.
 - Remove installer sections, you are not using.
 - Keep the dynamic `${version}` attribute. It refers to the Maven attribute that needs to be installed and will be injected from the market based on the version selected by the customer.
-![product-json](https://github.com/user-attachments/assets/7ca1699d-35de-4826-8531-da4a20c510c9)
 
 #### Custom Installation
 
@@ -130,31 +127,13 @@ You can test the installation in your local designer:
 
 # Market Integration
 
-## Publish 
-
 If you have made it to this point, congratulations! You have successfully built your first market-ready product.
 
 Now, to ensure that your product reaches the intended audience, please do not keep it private. Instead, create an [onboard-to-market](https://github.com/axonivy-market/market/issues/new/choose) issue, and the Octopus team will take responsibility for reviewing your product, addressing any potential issues, and ensuring it meets the necessary requirements. Once the review process is complete, the team will handle the publishing on the official [Axon Ivy Market Homepage](https://market.axonivy.com), making it available to users.
 
-## Create a release & Celebrate
-
-We can only provide approved versions of your product. 
-
-If you are happy with your product and its documentation, you simply need to initiate a release build pipeline from your 'actions'.
-
-![Release Build](https://github.com/axonivy/market/blob/master/doc/img/releaseBuild.png)
-
-The release build will:
-
-1) Deploy the maven artifacts to the GitHub package registry (which is mirrored under maven.axonivy.com)
-2) Tag your repository with the current version
-3) Create a new pull request to increment the version to the next development version, which you should then approve and merge.
-
 > [!NOTE]  
 > The [Axon Ivy Market Website](https://market.axonivy.com) updates every hour with the latest changes.
 > After onboarding your product or releasing a new version, please wait until the next hourly update before checking for your changes. If you encounter any issues or notice that changes are not appearing as expected, feel free to reach out to the Octopus team for support.
-
-
 
 It's immensely gratifying to share reusable workflow products with the Axon Ivy community!
 
