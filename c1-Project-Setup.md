@@ -14,11 +14,13 @@ The following steps will help you create a new market extension.
 Please note:  
 - The setup guidelines below are for connectors. If your product is a utility, replace `connector` with `utils` in the examples.
 
-![create](https://github.com/user-attachments/assets/aa454529-7b10-4470-b65f-cfc4ea1c8cf3)
+![create-repo](img/create-repo.png)
 
 - After creating a repository, navigate to the Actions tab and run the workflow **initialize-market-extension-publishing**. This process automatically updates the module name, type, and version in the POM files, product.json, and the headers of the README.
 
 ![initial-script](img/initialize-market-script.png)
+
+![script-options](img/publishing-workflow-options.png)
 
 Each repository is structured into three distinct projects
 * Main project – contains the core implementation of the extension
