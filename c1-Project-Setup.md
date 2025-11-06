@@ -10,8 +10,6 @@ Market extensions can serve different purposes:
 
 * **Utilities** offer general-purpose helper functions or technical components (e.g. [Database Utilities](https://market.axonivy.com/db-utils?version=13.1.1#tab-description)).
 
-The following steps will help you create a **new** market extension.
-
 ## Initialize a new repository
 
 1. Login to Github.com or create a new account if you do not have one yet.
