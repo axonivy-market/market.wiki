@@ -25,10 +25,6 @@ Market extensions can serve different purposes:
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/ed2d5e3a-8298-4880-9762-879e09d58ada" />
 
 
-![initial-script](img/initialize-market-script.png)
-
-![script-options](img/publishing-workflow-options.png)
-
 Each repository is structured into three distinct projects
 * Main project – contains the core implementation of the extension
 * Demo project (suffix *-demo*) – provides example use cases and showcases how the extension can be applied
