@@ -1,15 +1,21 @@
 ![Axon Ivy Banner - Mountain in Summer](https://github.com/axonivy-market/market/blob/master/.github/mountain_banner_summer.png)
 
-Anything that can be coded and wrapped in an Ivy project can be offered as market product. To distribute it in a safe and effective way, the product must be provided to be usable in a Maven-compatible workspace. The code, its build infrastructure and the target repository are made available (free of charge) on Github.
+Anything that can be coded and wrapped in an Ivy project can be offered as market extension. To distribute it in a safe and effective way, the extension must be provided to be usable in a Maven-compatible workspace. The code, its build infrastructure and the target repository are made available (free of charge) on Github.
 
-A good example of how a market product needs to be set up is the [Adobe Acrobat Sign Connector](https://github.com/axonivy-market/adobe-acrobat-sign-connector) for connectors and [DB Utils](https://github.com/axonivy-market/db-utils) for utilities. You can refer to this connector/utility if you're unsure about implementing your product.
+Market extensions can serve different purposes:
 
-The following steps will help you create a new market extension.
+* **Connectors** enable integration with external systems and services (e.g. [Adobe Acrobat Sign](https://github.com/axonivy-market/adobe-acrobat-sign-connector)).
+
+* **Solutions** provide complete, ready-to-use process applications that solve a business problem (e.g. [Process Analyzer](https://market.axonivy.com/process-analyser?version=13.1.2#tab-description)).
+
+* **Utilities** offer general-purpose helper functions or technical components (e.g. [Database Utilities](https://market.axonivy.com/db-utils?version=13.1.1#tab-description)).
+
+The following steps will help you create a **new** market extension.
 
 ## Initialize a new repository
 
 1. Login to Github.com or create a new account if you do not have one yet.
-2. Create a product repository **for your organization** using the [template](https://github.com/axonivy-market/market-product/generate).
+2. Create a repository **for your organization** using the [template](https://github.com/axonivy-market/market-product/generate).
 
 Please note:  
 - The setup guidelines below are for connectors. If your product is a utility, replace `connector` with `utils` in the examples.
