@@ -16,6 +16,8 @@ The following guide outlines the key steps needed to develop and publish a brand
 2. [Product Development](c2-Product-Development)  
 3. [Market Integration](c3-Market-Integration)
 
+
+
 ## 🔄 Contributing to existing repositories the Marketplace
 
 All contributions to existing Marketplace artefacts must be made via **forks** and **pull requests**.  
@@ -24,7 +26,7 @@ Direct write access to the `main` branch is restricted. This ensures that every 
 Please follow the contribution guidelines when submitting a PR. If you have any questions, reach out to the relevant CODEOWNER (check the .github folder to find out who this is).
 
 
-## Roles and Responsibilities in the Marketplace Project
+# Roles and Responsibilities in the Marketplace Project
 
 To ensure clear collaboration in the open-source Marketplace project, we define the following key roles:
 
