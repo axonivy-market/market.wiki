@@ -6,9 +6,9 @@
 
 Do you want to share your new product in the Axon Ivy Market?  
   
-Whether it's a connector to another 3rd-party-system, a demo of a smart Axon Ivy solution, or any other kind of software built with Axon Ivy — if it can be coded and wrapped in an Ivy project, it can become a market product!   
+Whether it's a connector to another 3rd-party-system, a demo of a smart Axon Ivy solution, or any other kind of utility implemented with Axon Ivy — if it can be coded and wrapped in an Ivy project, it can become a market extension!   
   
-Then the following guide is for you. It outlines the key steps needed to develop and publish your own market product and make it available to the community.
+The following guide outlines the key steps needed to develop and publish a brand new market extension and make it available to the community.
 
 ### 🚀 Guide Overview
 
