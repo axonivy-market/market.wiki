@@ -16,7 +16,9 @@ Market extensions can serve different purposes:
 2. Create a repository **for your organization** using the [template](https://github.com/axonivy-market/market-product/generate).
 
 - After creating the repository in your account, navigate to the Actions tab and run the workflow **initialize-market-extension-publishing**. 
-<img width="1595" height="432" alt="image" src="https://github.com/user-attachments/assets/3cd88023-1dc4-40d6-8dc8-1dea5bd6d938" />
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/90bf9ef5-f5a1-4503-aac1-7f9cd4e6a5e8" />
+
 
 - This process automatically updates the module name, type, and version in the POM files, product.json, and the headers of the README.
 
