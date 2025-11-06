@@ -20,7 +20,10 @@ Market extensions can serve different purposes:
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/90bf9ef5-f5a1-4503-aac1-7f9cd4e6a5e8" />
 
 
-- This process automatically updates the module name, type, and version in the POM files, product.json, and the headers of the README.
+- This process supports you with some documentation tasks by automatically updating some key information — such as the product name (used, for example, on our [Market Homepage](https://market.axonivy.com/) as the extension name), the category (e.g. connector, solution, or utility — see above), and the version. These values are automatically written to the POM file, the product.json, and the headers of the README file.
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/ed2d5e3a-8298-4880-9762-879e09d58ada" />
+
 
 ![initial-script](img/initialize-market-script.png)
 
