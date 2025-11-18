@@ -15,11 +15,52 @@ Enhance the start element of your connector by adding a description and assignin
 The result will be:
 ![result](https://github.com/user-attachments/assets/56fb13b3-7732-49ff-998f-649f5491190b)
 
-## Set up variables
-When implementing your product, you may need to configure variables such as secretKey, accessToken, and others to enable dynamic runtime processes. To manage these variables effectively, refer to the [Variables Editor](https://dev.axonivy.com/doc/dev/designer-guide/configuration/variables.html) documentation.
+## Set up and structure Variables
+When implementing your product, you may need to configure variables such as `secretKey`, and `accessToken`. Define all variables in YAML format following a hierarchical structure based on your project's `groupId`. This ensures clear namespacing, preventing conflicts across different projects in the marketplace. To manage these variables effectively, refer to the [Variables Editor](https://developer.axonivy.com/doc/latest/en/designer-guide/configuration/variables.html) documentation.
 
 > [!TIP]  
-> To avoid any warnings, always use **camelCase** when naming variable keys for better compatibility and readability.
+> Use **camelCase** for variable keys to avoid warning.
+
+### Steps
+
+1. Take your `groupId` from the `pom.xml` file
+2. Split it by dots (`.`)
+3. Create a nested YAML structure following the same hierarchy
+4. Place your project-specific variables under the deepest level
+
+### Example
+
+If your `pom.xml` contains:
+
+```xml
+<groupId>com.axonivy.utils.db</groupId>
+```
+
+Then structure your `variables.yaml` as:
+
+```yaml
+Variables:
+  com:
+    axonivy:
+      utils:
+        db:
+          # Database connection string
+          database: ""
+          # Database username
+          username: ""
+          # Maximum connection pool size
+          maxPoolSize: 10
+```
+
+### Benefits
+
+- **Namespace isolation**: Prevents variable name collisions between different projects
+- **Clear ownership**: Immediately identifies which project owns which variables
+- **Maintainability**: Easier to locate and manage variables in large applications
+- **Consistency**: Standardized approach across all marketplace projects
+
+> [!NOTE]  
+> This structure applies to new projects and future development. Existing projects may continue using their current variable structure to avoid breaking changes.
 
 ### Keeping secrets out of GitHub
 
