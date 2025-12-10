@@ -20,8 +20,7 @@ Market extensions can serve different purposes:
 
 
 4. This process supports you with some documentation tasks by automatically updating some key information — such as the product name (used, for example, on our [Market Homepage](https://market.axonivy.com/) as the extension name), the category (e.g. connector, solution, or utility — see above), and the version. These values are automatically written to the POM file, the product.json, and the headers of the README file.  
-![automate](https://github.com/user-attachments/assets/3c727503-b8a1-4d91-98ed-67559f0e1429)
-
+![automate](https://github.com/user-attachments/assets/20b1217d-2336-485f-8961-815bc51c1ed8)
 
 5. Each repository is structured into three distinct projects
   - Main project – contains the core implementation of the extension
