@@ -120,7 +120,7 @@ To prevent false positives, users can define additional accepted words by creati
 
 <img width="475" height="49" alt="image" src="https://github.com/user-attachments/assets/a6f99c7a-af14-466c-9a8b-242be4c2978b" />
 
-<img width="601" height="115" alt="image" src="https://github.com/user-attachments/assets/72b9a08f-b734-4e99-b9aa-1ed5491f2817" />
+<img width="546" height="118" alt="image" src="https://github.com/user-attachments/assets/b501fb7c-d1cf-4efd-9a9c-3b076aecff39" />
 
 ### File Format
 
