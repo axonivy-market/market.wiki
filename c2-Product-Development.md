@@ -111,10 +111,11 @@ We provide an integrated **CSpell check** feature in our CI build pipeline.
 
 CSpell automatically validates spelling across each connector repository during every CI build. It checks the content against a predefined dictionary of common words configured in the CI workflow.
 
+You can find these default predefined words [here](https://raw.githubusercontent.com/axonivy-market/github-workflows/master/cspell.json).
 
 ## Adding Custom Words
 
-In some cases, CSpell may flag a word as incorrect even though it is valid within the connector’s specific context (for example, domain-specific terminology).
+In some cases, CSpell may flag a word as incorrect even though it is valid within the extension’s specific context (for example, domain-specific terminology).
 
 To prevent false positives, users can define additional accepted words by creating the following file: .github/cspell-extra-words.txt
 
