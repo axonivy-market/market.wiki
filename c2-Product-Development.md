@@ -105,22 +105,38 @@ Furthermore, you don't have to put any extra effort into setting up build jobs f
 Add, commit and push the created project files to Github.com. 
     1. A GitHub Action build will run automatically and verify that the projects can be built and published with Maven.
 
-# Cspell check
-We also support a feature to check spelling with default words. You can see these words here.
+# CSpell Check Integration
 
-This build will run each CI build from each connector. It will validate the repositories with common words from the file in the CI build.
+We provide an integrated **CSpell check** feature in our CI build pipeline.
 
-If any reused workflow wants to contribute new words for their own, they can create a file "cspell-extra-words.txt" in the path ".github/".
+CSpell automatically validates spelling across each connector repository during every CI build. It checks the content against a predefined dictionary of common words configured in the CI workflow.
 
-In this file, each word is separated by commas as shown in the image below.
 
-<img width="489" height="64" alt="image" src="https://github.com/user-attachments/assets/bc34a19f-a0be-4c5e-a7f7-8da1eb1cfc82" />
+## Adding Custom Words
 
-Then in the CI build, the user just needs to pass the argument to the reused workflow, and the Cspell check will merge our new words to the default words from the Cspell file.
+In some cases, CSpell may flag a word as incorrect even though it is valid within the connector’s specific context (for example, domain-specific terminology).
+
+To prevent false positives, users can define additional accepted words by creating the following file: .github/cspell-extra-words.txt
+
+<img width="475" height="49" alt="image" src="https://github.com/user-attachments/assets/a6f99c7a-af14-466c-9a8b-242be4c2978b" />
 
 <img width="601" height="115" alt="image" src="https://github.com/user-attachments/assets/72b9a08f-b734-4e99-b9aa-1ed5491f2817" />
 
-When the Cspell detect any unknown words, It will create a reports that contains all them. You can find and download it in "Artifacts" section when the CI build is done
+### File Format
+
+- Each word must be separated by commas.
+- All listed words will be treated as valid during the CSpell check.
+- During the CI build, these custom words will be merged with the default CSpell dictionary.
+
+
+## Error Reporting
+
+If CSpell detects any unknown words:
+
+- The CI build will generate a report listing all detected spelling issues.
+- After the CI build completes, the report can be downloaded from the **Artifacts** section.
+
+This ensures consistent spelling validation across all connectors while still allowing flexibility for project-specific terminology.
 
 <img width="859" height="294" alt="image" src="https://github.com/user-attachments/assets/fb457b5e-1e30-473c-9c51-1ddbcea30340" />
 
