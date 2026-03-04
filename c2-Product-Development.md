@@ -124,9 +124,9 @@ When the Cspell detect any unknown words, It will create a reports that contains
 
 <img width="859" height="294" alt="image" src="https://github.com/user-attachments/assets/fb457b5e-1e30-473c-9c51-1ddbcea30340" />
 
-<img width="1510" height="316" alt="image" src="https://github.com/user-attachments/assets/0686349c-1387-4b87-a534-6124d3da063b" />
+<img width="1110" height="325" alt="image" src="https://github.com/user-attachments/assets/935b1b20-56a3-40e6-a76b-871c42147398" />
 
-<img width="1425" height="352" alt="image" src="https://github.com/user-attachments/assets/66e7dd6d-37a7-4b95-a912-78d4b70ddb2c" />
+<img width="1123" height="239" alt="image" src="https://github.com/user-attachments/assets/5f25eaab-9b3e-4b78-bd4b-d8649fe6d181" />
 
 
 > [!NOTE]  
