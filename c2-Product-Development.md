@@ -105,5 +105,29 @@ Furthermore, you don't have to put any extra effort into setting up build jobs f
 Add, commit and push the created project files to Github.com. 
     1. A GitHub Action build will run automatically and verify that the projects can be built and published with Maven.
 
+# Cspell check
+We also support a feature to check spelling with default words. You can see these words here.
+
+This build will run each CI build from each connector. It will validate the repositories with common words from the file in the CI build.
+
+If any reused workflow wants to contribute new words for their own, they can create a file "cspell-extra-words.txt" in the path ".github/".
+
+In this file, each word is separated by commas as shown in the image below.
+
+<img width="489" height="64" alt="image" src="https://github.com/user-attachments/assets/bc34a19f-a0be-4c5e-a7f7-8da1eb1cfc82" />
+
+Then in the CI build, the user just needs to pass the argument to the reused workflow, and the Cspell check will merge our new words to the default words from the Cspell file.
+
+<img width="601" height="115" alt="image" src="https://github.com/user-attachments/assets/72b9a08f-b734-4e99-b9aa-1ed5491f2817" />
+
+When the Cspell detect any unknown words, It will create a reports that contains all them. You can find and download it in "Artifacts" section when the CI build is done
+
+<img width="859" height="294" alt="image" src="https://github.com/user-attachments/assets/fb457b5e-1e30-473c-9c51-1ddbcea30340" />
+
+<img width="1510" height="316" alt="image" src="https://github.com/user-attachments/assets/0686349c-1387-4b87-a534-6124d3da063b" />
+
+<img width="1425" height="352" alt="image" src="https://github.com/user-attachments/assets/66e7dd6d-37a7-4b95-a912-78d4b70ddb2c" />
+
+
 > [!NOTE]  
 > If the **CI build** and/or **Dev build** fails after pushing the files, don’t worry! The Octopus team will assist you in resolving the build issues both before and after onboarding your product.
