@@ -3,7 +3,7 @@ To implement your new market extension, you may use all the tools and features o
 
 To make your functions reusable, add one or more callable sub-processes that act as wrappers around them. These sub-processes can then be used by users of your product.
 
-## Labeling
+## Labeling****
 In the activity drawer of the process editor, there is a common element called [Connector](https://dev.axonivy.com/doc/dev/concepts/3rd-party-integration/process-extensions.html#connector-elements). Most market products implement a connector to an existing third-party service or technology stack. These should be listed here as a connector element.
 
 To be listed in this drawer, you must mark your Callable SubProcess StartEvents as `connector`: Open the label editor of the start element and add the tag “connector” on the [Name Tab](https://dev.axonivy.com/doc/dev/designer-guide/process-modeling/process-elements/common-tabs.html#name-tab).
@@ -117,7 +117,7 @@ You can find these default predefined words [here](https://raw.githubusercontent
 
 In some cases, CSpell may flag a word as incorrect even though it is valid within the extension’s specific context (for example, domain-specific terminology).
 
-To prevent false positives, you can define additional accepted words by creating the following file: .github/cspell-extra-words.txt
+To prevent false positives, you can define additional accepted words by creating the following file: `.github/cspell-extra-words.txt`
 
 <img width="475" height="49" alt="image" src="https://github.com/user-attachments/assets/a6f99c7a-af14-466c-9a8b-242be4c2978b" />
 
