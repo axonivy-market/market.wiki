@@ -109,7 +109,7 @@ Add, commit and push the created project files to Github.com.
 
 We provide an integrated **CSpell check** feature in our CI build pipeline.
 
-CSpell automatically validates spelling across each connector repository during every CI build. It checks the content against a predefined dictionary of common words configured in the CI workflow.
+CSpell automatically validates spelling across each repository during every CI build. It compares the content against a predefined dictionary of commonly accepted words that is configured in the CI workflow.
 
 You can find these default predefined words [here](https://raw.githubusercontent.com/axonivy-market/github-workflows/master/cspell.json).
 
@@ -117,7 +117,7 @@ You can find these default predefined words [here](https://raw.githubusercontent
 
 In some cases, CSpell may flag a word as incorrect even though it is valid within the extension’s specific context (for example, domain-specific terminology).
 
-To prevent false positives, users can define additional accepted words by creating the following file: .github/cspell-extra-words.txt
+To prevent false positives, you can define additional accepted words by creating the following file: .github/cspell-extra-words.txt
 
 <img width="475" height="49" alt="image" src="https://github.com/user-attachments/assets/a6f99c7a-af14-466c-9a8b-242be4c2978b" />
 
