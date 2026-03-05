@@ -117,34 +117,26 @@ You can find these default predefined words [here](https://raw.githubusercontent
 
 In some cases, CSpell may flag a word as incorrect even though it is valid within the extension’s specific context (for example, domain-specific terminology).
 
-To prevent false positives, you can define additional accepted words by creating the following file: `.github/cspell-extra-words.txt`
+To help prevent false positives, you can define additional accepted words by creating a file named `.github/cspell-extra-words.txt` and listing them there. During the CI build, these words will be merged with the default CSpell dictionary and treated as valid during the CSpell check. Please separate each word with a comma.
 
-<img width="475" height="49" alt="image" src="https://github.com/user-attachments/assets/a6f99c7a-af14-466c-9a8b-242be4c2978b" />
+![](./img/cspell-file-format.png)
 
-<img width="546" height="118" alt="image" src="https://github.com/user-attachments/assets/b501fb7c-d1cf-4efd-9a9c-3b076aecff39" />
-
-### File Format
-
-- Each word must be separated by commas.
-- All listed words will be treated as valid during the CSpell check.
-- During the CI build, these custom words will be merged with the default CSpell dictionary.
-
+![](./img/declare-cspell-check-in-ci-build.png)
 
 ## Error Reporting
 
-If CSpell detects any unknown words:
+If CSpell detects any words that may be considered typos:
 
 - The CI build will generate a report listing all detected spelling issues.
-- After the CI build completes, the report can be downloaded from the **Artifacts** section.
+- After the build completes, spellcheck-results can be downloaded from the **Artifacts** section of the build
 
-This ensures consistent spelling validation across all connectors while still allowing flexibility for project-specific terminology.
+This ensures consistent spelling validation across all extensions while still allowing flexibility for project-specific terminology.
 
-<img width="859" height="294" alt="image" src="https://github.com/user-attachments/assets/fb457b5e-1e30-473c-9c51-1ddbcea30340" />
+![](./img/cspell-check-failed.png)
 
-<img width="1110" height="325" alt="image" src="https://github.com/user-attachments/assets/935b1b20-56a3-40e6-a76b-871c42147398" />
+![](./img/cspell-check-results-place.png)
 
-<img width="1123" height="239" alt="image" src="https://github.com/user-attachments/assets/5f25eaab-9b3e-4b78-bd4b-d8649fe6d181" />
-
+![](./img/spellcheck-reports.png)
 
 > [!NOTE]  
 > If the **CI build** and/or **Dev build** fails after pushing the files, don’t worry! The Octopus team will assist you in resolving the build issues both before and after onboarding your product.
