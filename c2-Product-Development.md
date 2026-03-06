@@ -121,6 +121,8 @@ To help prevent false positives, you can define additional accepted words by cre
 
 ![](./img/cspell-file-format.png)
 
+Then declare the path to your extra words file in the CI uses configuration, as shown in the image below.
+
 ![](./img/declare-cspell-check-in-ci-build.png)
 
 ## Error Reporting
@@ -128,7 +130,7 @@ To help prevent false positives, you can define additional accepted words by cre
 If CSpell detects any words that may be considered typos:
 
 - The CI build will generate a report listing all detected spelling issues.
-- After the build completes, spellcheck-results can be downloaded from the **Artifacts** section of the build
+- After the build completes, the report `spellcheck-results ` can be downloaded from the **Artifacts** section of the build
 
 This ensures consistent spelling validation across all extensions while still allowing flexibility for project-specific terminology.
 
