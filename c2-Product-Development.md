@@ -117,11 +117,11 @@ You can find these default predefined words [here](https://raw.githubusercontent
 
 In some cases, CSpell may flag a word as incorrect even though it is valid within the extension’s specific context (for example, domain-specific terminology).
 
-To help prevent false positives, you can define additional accepted words by creating a file named `.github/cspell-extra-words.txt` and listing them there. During the CI build, these words will be merged with the default CSpell dictionary and treated as valid during the CSpell check. Please separate each word with a comma.
+To help prevent false positives, you can define additional accepted words by creating a file named `.github/cspell-extra-words.txt` and listing them there. Note that each word must be separated by a comma. 
 
 ![](./img/cspell-file-format.png)
 
-Then declare the path to your extra words file in the CI uses configuration, as shown in the image below.
+Then declare the file path in the CI configuration file `.github/workflows/ci.yml`. During the CI build, these words will be merged with the default CSpell dictionary and treated as valid during the CSpell check.
 
 ![](./img/declare-cspell-check-in-ci-build.png)
 
@@ -130,7 +130,7 @@ Then declare the path to your extra words file in the CI uses configuration, as 
 If CSpell detects any words that may be considered typos:
 
 - The CI build will generate a report listing all detected spelling issues.
-- After the build completes, the report `spellcheck-results ` can be downloaded from the **Artifacts** section of the build
+- After the build completes, the report `spellcheck-results` can be downloaded from the **Artifacts** section of the build
 
 This ensures consistent spelling validation across all extensions while still allowing flexibility for project-specific terminology.
 
