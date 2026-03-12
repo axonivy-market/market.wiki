@@ -127,18 +127,14 @@ Then declare the file path in the CI configuration file `.github/workflows/ci.ym
 
 ## Error Reporting
 
-If CSpell detects any words that may be considered typos:
-
-- The CI build will generate a report listing all detected spelling issues.
-- After the build completes, the report `spellcheck-results` can be downloaded from the **Artifacts** section of the build
+If CSpell detects any words that may be considered typos, the CI build will generate a report listing all detected spelling issues. You can view the report by following the steps `Run CSpell - Spell Check` from the CI build or checking the `Warnings` in the `Annotations` section of the build summary.
 
 This ensures consistent spelling validation across all extensions while still allowing flexibility for project-specific terminology.
 
+![](./img/cspell-check-warning-in-summary.png)
+
 ![](./img/cspell-check-failed.png)
 
-![](./img/cspell-check-results-place.png)
-
-![](./img/spellcheck-reports.png)
 
 > [!NOTE]  
 > If the **CI build** and/or **Dev build** fails after pushing the files, don’t worry! The Octopus team will assist you in resolving the build issues both before and after onboarding your product.
