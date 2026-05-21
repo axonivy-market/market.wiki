@@ -12,6 +12,36 @@ To publish your product in the Axon Ivy Market, you must have an additional Mave
 
 The **README.md** is a markdown-formatted text file designed to promote, highlight your product's features and provide useful setup instructions. These README files are prominently displayed on your product detail page, making them a key tool to communicate with users.
 
+#### README Generator Tool
+
+To help you get started quickly, we provide a README Generator Skill tool that creates an initial `README.md` for English and `README_DE.md` for German languages version structure based on your product information. This tool generates a professional template that you can customize further.
+
+##### README Generator Skill
+
+Requirements:
+- gh cli version >= 2.90.0
+
+
+Install a skill. You can run gh skill install with no arguments for a fully interactive flow, or specify a repository to browse its skills interactively:
+
+```
+gh skill install axonivy-market/skillset-for-documentation --allow-hidden-dirs
+```
+Then you can choose a specific skill or all skills
+
+<img width="1131" height="350" alt="image" src="https://github.com/user-attachments/assets/35648930-180e-455a-b56f-b14e56b497c0" />
+
+Currently, we only support GitHub Copilot
+
+<img width="845" height="108" alt="image" src="https://github.com/user-attachments/assets/6e4c8471-9271-490d-940e-8bb00c187e95" />
+
+Finally, skills folder will be installed into your project.
+
+<img width="296" height="316" alt="image" src="https://github.com/user-attachments/assets/b18c6123-9380-454e-8d1a-d12705bf80eb" />
+
+To generate initial README files with AI assistance. You can input in Copilot with command: ``/generate-ivy-readme``
+
+
 #### Visuals Leverage
 
 Enhance README files with visuals like screenshots or GIFs. Just add these images to the product directory (e.g. under ``images/my-screen.png``) and incorporate them into your **README.md** with a relative link ```![My Fancy Feature](images/my-screen.png)```.
@@ -138,3 +168,4 @@ Now, to ensure that your product reaches the intended audience, please do not ke
 It's immensely gratifying to share reusable workflow products with the Axon Ivy community!
 
 **Thank you very much for your valuable contribution!**
+***
