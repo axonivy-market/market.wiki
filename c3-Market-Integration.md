@@ -27,7 +27,7 @@ Install a skill. You can run gh skill install with no arguments for a fully inte
 ```
 gh skill install axonivy-market/skillset-for-documentation --allow-hidden-dirs
 ```
-Then you can choose a specific skill or all skills
+Then you can choose a specific skill or all skills.
 
 <img width="1131" height="350" alt="image" src="https://github.com/user-attachments/assets/35648930-180e-455a-b56f-b14e56b497c0" />
 
