@@ -39,6 +39,7 @@ Finally, skills folder will be installed into your project.
 
 <img width="296" height="316" alt="image" src="https://github.com/user-attachments/assets/b18c6123-9380-454e-8d1a-d12705bf80eb" />
 
+
 To generate initial README files with AI assistance. You can input in Copilot with command: ``/generate-ivy-readme``
 
 
