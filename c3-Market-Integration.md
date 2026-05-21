@@ -31,7 +31,7 @@ Then you can choose a specific skill or all skills
 
 <img width="1131" height="350" alt="image" src="https://github.com/user-attachments/assets/35648930-180e-455a-b56f-b14e56b497c0" />
 
-Currently, we only support GitHub Copilot
+Currently, we only support GitHub Copilot.
 
 <img width="845" height="108" alt="image" src="https://github.com/user-attachments/assets/6e4c8471-9271-490d-940e-8bb00c187e95" />
 
