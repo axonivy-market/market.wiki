@@ -18,8 +18,8 @@ To help you get started quickly, we provide a README Generator Skill tool that c
 
 ##### README Generator Skill
 
-Requirements:
-- gh cli version >= 2.90.0
+> [!IMPORTANT] 
+> - gh cli version >= 2.90.0
 
 
 Install a skill. You can run gh skill install with no arguments for a fully interactive flow, or specify a repository to browse its skills interactively:
@@ -27,15 +27,15 @@ Install a skill. You can run gh skill install with no arguments for a fully inte
 ```
 gh skill install axonivy-market/skillset-for-documentation --allow-hidden-dirs
 ```
-Then you can choose a specific skill or all skills.
+- You can choose a specific skill or all skills.
 
 <img width="1131" height="350" alt="image" src="https://github.com/user-attachments/assets/35648930-180e-455a-b56f-b14e56b497c0" />
 
-Currently, we only support GitHub Copilot.
+- Currently, we only support GitHub Copilot.
 
 <img width="845" height="108" alt="image" src="https://github.com/user-attachments/assets/6e4c8471-9271-490d-940e-8bb00c187e95" />
 
-Finally, skills folder will be installed into your project.
+- Finally, skills folder will be installed into your project.
 
 <img width="296" height="316" alt="image" src="https://github.com/user-attachments/assets/b18c6123-9380-454e-8d1a-d12705bf80eb" />
 
