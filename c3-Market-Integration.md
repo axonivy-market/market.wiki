@@ -40,7 +40,7 @@ gh skill install axonivy-market/skillset-for-documentation
 <img width="296" height="316" alt="image" src="https://github.com/user-attachments/assets/b18c6123-9380-454e-8d1a-d12705bf80eb" />
 
 
-- To generate initial README files with AI assistance. You can input in Copilot with command: ``/market-prod-callsubs-readme``
+- To generate initial README files with AI assistance. You can input in your Agent AI with command: ``/market-prod-callsubs-readme``
 
 
 #### Visuals Leverage
