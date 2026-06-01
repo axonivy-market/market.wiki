@@ -25,13 +25,13 @@ To help you get started quickly, we provide a README Generator Skill tool that c
 Install a skill. You can run gh skill install with no arguments for a fully interactive flow, or specify a repository to browse its skills interactively:
 
 ```
-gh skill install axonivy-market/skillset-for-documentation --allow-hidden-dirs
+gh skill install axonivy-market/skillset-for-documentation
 ```
 - You can choose a specific skill or all skills.
 
 <img width="1131" height="350" alt="image" src="https://github.com/user-attachments/assets/35648930-180e-455a-b56f-b14e56b497c0" />
 
-- Currently, we only support GitHub Copilot.
+- Feel free to choose any AI agent.
 
 <img width="845" height="108" alt="image" src="https://github.com/user-attachments/assets/6e4c8471-9271-490d-940e-8bb00c187e95" />
 
