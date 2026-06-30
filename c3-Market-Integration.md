@@ -25,7 +25,7 @@ To help you get started quickly, we provide a README Generator Skill tool that c
 Install a skill. You can run gh skill install with no arguments for a fully interactive flow, or specify a repository to browse its skills interactively:
 
 ```
-gh skill install axonivy-market/skillset-for-documentation
+gh skill install axonivy-market/skillset-for-documentation --allow-hidden-dirs
 ```
 - You can choose a specific skill or all skills.
 
@@ -35,7 +35,7 @@ gh skill install axonivy-market/skillset-for-documentation
 
 <img width="845" height="108" alt="image" src="https://github.com/user-attachments/assets/6e4c8471-9271-490d-940e-8bb00c187e95" />
 
-- Finally, skills folder will be installed into your project.
+- Finally, skills folder will be installed into your project: `.agents` folder
 
 <img width="296" height="316" alt="image" src="https://github.com/user-attachments/assets/b18c6123-9380-454e-8d1a-d12705bf80eb" />
 
