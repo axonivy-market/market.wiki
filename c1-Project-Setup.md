@@ -6,9 +6,9 @@ Market extensions can serve different purposes:
 
 * **Connectors** enable integration with external systems and services (e.g. [Adobe Acrobat Sign](https://github.com/axonivy-market/adobe-acrobat-sign-connector)).
 
-* **Solutions** provide complete, ready-to-use process applications that solve a business problem (e.g. [Process Analyzer](https://market.axonivy.com/process-analyser?version=13.1.2#tab-description)).
-
 * **Utilities** offer general-purpose helper functions or technical components (e.g. [Database Utilities](https://market.axonivy.com/db-utils?version=13.1.1#tab-description)).
+
+* **Demos** showcase how to implement a specific feature or solve a problem with Axon Ivy, ready to explore and learn from (e.g. [Form Editor Demos](https://github.com/axonivy-market/formeditor-demos)).
 
 ## Initialize a new repository
 
